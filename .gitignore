@@ -1,0 +1,5 @@
+external_data/*
+.idea/*
+.venv/*
+data/*
+results/*

@@ -1,0 +1,1404 @@
+gene_symbol,call,concordance,biofluid_plausibility,tissue,specificity,primary_tissue,adj.P.Val,logFC
+MDK,caution,not_in_atlas,plausible,detected,specific,multiple,1.10E-134,2.044336246
+NTN1,decline,suppressed,plausible,discordant,specific,Testis,2.09E-126,1.164226904
+SMOC1,decline,suppressed,plausible,discordant,specific,Testis,6.49E-115,0.958102688
+APP,caution,variable,plausible,detected,specific,multiple,4.74E-93,0.859561626
+SFRP1,decline,suppressed,plausible,discordant,specific,Testis,1.18E-90,0.676558675
+FLT1,decline,variable,plausible,detected,specific,Skin,1.28E-52,0.376944011
+TMEFF2,caution,variable,plausible,detected,specific,Cerebral cortex,2.14E-50,0.261217897
+PAFAH1B3,decline,not_in_atlas,implausible,detected,specific,multiple,3.61E-46,0.232191964
+ICAM1,decline,variable,plausible,detected,specific,Lung,2.70E-45,0.589096279
+SLIT2,caution,not_in_atlas,plausible,detected,specific,multiple,1.52E-43,0.273043895
+SPOCK3,caution,not_in_atlas,plausible,discordant,specific,multiple,1.84E-39,0.238136991
+SPOCK1,caution,not_in_atlas,plausible,detected,specific,multiple,8.43E-39,0.174298069
+NPTX2,decline,suppressed,plausible,detected,specific,Pancreas,2.26E-38,-0.494513773
+SPOCK2,decline,variable,plausible,detected,specific,Skin,4.45E-37,0.311680532
+MAPK3,decline,concordant,implausible,detected,broad,Cerebral cortex,8.71E-37,0.186559766
+RPS6KA2,decline,concordant,implausible,detected,specific,Skin,2.30E-36,0.151660756
+VGF,decline,variable,plausible,detected,specific,Testis,3.63E-34,-0.542421877
+GPNMB,caution,not_in_atlas,plausible,detected,specific,multiple,3.00E-33,0.565786935
+SDC4,caution,concordant,plausible,detected,broad,Skin,3.37E-33,0.263772153
+MAPK1,decline,concordant,implausible,detected,broad,Cerebral cortex,1.23E-32,0.157930278
+HSPB1,decline,variable,implausible,discordant,specific,Skin,2.07E-32,0.448643308
+IGFBP5,caution,not_in_atlas,plausible,detected,specific,multiple,4.08E-32,0.265561279
+MACROD1,decline,not_in_atlas,implausible,detected,specific,multiple,7.72E-32,0.226184234
+FHL1,decline,variable,implausible,discordant,specific,Testis,1.43E-30,0.212873374
+GAPDH,decline,concordant,implausible,detected,specific,Skin,1.91E-30,0.071737781
+DBI,decline,variable,implausible,detected,specific,multiple,9.98E-30,0.257752387
+RTN4,decline,suppressed,plausible,detected,specific,Testis,9.98E-30,-0.126049926
+SPON1,caution,not_in_atlas,plausible,detected_1platform,specific,multiple,6.40E-29,0.181046828
+GFAP,decline,variable,implausible,detected,specific,Testis,1.43E-28,0.636512583
+BBOX1,decline,suppressed,implausible,discordant,specific,Skin,1.92E-28,0.326792294
+GMPR,caution,not_in_atlas,no_data,detected,specific,multiple,3.41E-28,0.411760229
+PBXIP1,decline,variable,implausible,detected,broad,Testis,3.85E-28,0.271578042
+CLU,decline,variable,plausible,detected,specific,Stomach,5.18E-28,0.301333768
+C4A,decline,variable,plausible,discordant,specific,Liver,2.11E-27,0.621852196
+PLSCR4,caution,not_in_atlas,plausible,discordant,specific,multiple,2.14E-27,0.283059904
+ADCYAP1R1,decline,suppressed,plausible,detected,specific,multiple,2.19E-27,0.205239673
+PTPRF,caution,not_in_atlas,plausible,detected,specific,multiple,1.29E-26,-0.088507768
+HGF,caution,concordant,no_data,detected,broad,Skin,2.12E-26,0.451052827
+LRRC4B,caution,not_in_atlas,plausible,detected,specific,multiple,3.29E-26,-0.124051914
+CD109,decline,suppressed,plausible,discordant,specific,multiple,4.96E-26,0.29100371
+DKK3,decline,variable,plausible,detected,specific,Colon,4.96E-26,0.202928562
+HEBP2,decline,concordant,implausible,detected,specific,Skin,9.44E-26,0.170613741
+FABP7,decline,variable,implausible,detected,specific,multiple,2.49E-25,0.316491181
+HTRA1,decline,variable,plausible,detected,specific,Stomach,2.71E-25,0.364847651
+PEA15,decline,variable,implausible,detected,specific,Cerebral cortex,3.83E-25,0.149128881
+PLCD3,decline,variable,implausible,detected,broad,multiple,4.85E-25,0.20539243
+ADAM11,caution,variable,plausible,detected,specific,Cerebral cortex,1.23E-24,-0.143848463
+HMOX2,caution,concordant,plausible,detected,broad,Skin,1.61E-24,-0.094443305
+S100A6,caution,concordant,plausible,detected,broad,Skin,3.07E-24,0.406046295
+ESD,decline,variable,implausible,detected,specific,multiple,3.31E-24,0.149485082
+NECTIN1,decline,variable,plausible,detected,specific,Skin,4.86E-24,-0.154803662
+TIMP2,decline,suppressed,plausible,discordant,specific,Testis,7.65E-24,0.165670923
+PLEC,caution,concordant,implausible,detected,broad,Colon,8.10E-24,0.209635685
+ADGRG1,caution,not_in_atlas,plausible,detected,specific,multiple,8.30E-24,0.197325307
+BDH2,decline,variable,implausible,detected,specific,Colon,1.23E-23,0.245421675
+SQSTM1,decline,variable,implausible,detected,broad,multiple,1.30E-23,0.303777396
+SGTB,decline,variable,no_data,detected,specific,Testis,1.42E-23,-0.151768889
+ADH5,decline,variable,implausible,detected,specific,multiple,1.43E-23,0.152458636
+LSP1,decline,variable,plausible,detected,specific,Skin,3.21E-23,0.361558892
+PLCD1,caution,variable,no_data,detected,specific,multiple,3.88E-23,0.238921105
+MAP1LC3A,decline,suppressed,implausible,detected,specific,Cerebral cortex,7.75E-23,-0.102518753
+ITPKB,decline,variable,implausible,detected,specific,Colon,1.16E-22,0.247654157
+APCS,decline,suppressed,plausible,discordant,specific,Testis,1.16E-22,0.594440712
+PRDX1,decline,concordant,implausible,detected,specific,Spleen,1.34E-22,0.157194135
+ENO1,caution,concordant,plausible,detected,broad,Skin,1.43E-22,0.103207756
+UGP2,decline,suppressed,implausible,discordant,specific,Liver,1.43E-22,0.085832142
+OLFML3,caution,not_in_atlas,plausible,detected,specific,multiple,1.45E-22,0.577836891
+C4B,decline,variable,plausible,discordant,specific,Liver,2.42E-22,0.402065717
+LTA4H,decline,concordant,implausible,detected,broad,Lung,2.85E-22,0.084422873
+CAPNS1,caution,concordant,plausible,detected,broad,Cerebral cortex,2.87E-22,0.119552597
+CAPG,decline,variable,implausible,discordant,specific,Skin,3.73E-22,0.298582363
+FAH,decline,suppressed,no_data,discordant,specific,Liver,4.54E-22,0.189172968
+MAOB,caution,concordant,plausible,detected,broad,Skin,4.71E-22,0.215254389
+GJA1,decline,variable,plausible,detected,specific,Skin,5.26E-22,0.28124223
+SST,decline,suppressed,plausible,detected,specific,Colon,6.72E-22,-0.328294358
+UNC13D,decline,variable,implausible,detected,specific,Stomach,7.01E-22,0.566239429
+GNPDA1,decline,not_in_atlas,implausible,detected,specific,multiple,8.88E-22,0.069845623
+GNAI1,decline,variable,plausible,detected,specific,Testis,9.25E-22,-0.075763004
+NCALD,caution,variable,no_data,detected,specific,multiple,1.23E-21,-0.193039601
+ASPH,caution,not_in_atlas,plausible,detected,specific,multiple,1.27E-21,0.137467226
+NPEPPS,decline,not_in_atlas,implausible,detected,specific,multiple,1.41E-21,0.059400826
+DCLK1,decline,variable,no_data,detected,specific,Colon,1.45E-21,-0.115107163
+NRN1,caution,not_in_atlas,plausible,detected,specific,multiple,1.79E-21,-0.345789253
+PHYHD1,caution,not_in_atlas,no_data,detected,specific,multiple,1.83E-21,0.307430071
+PPIA,caution,not_in_atlas,plausible,detected,specific,multiple,2.49E-21,0.058074272
+MAP2K6,decline,concordant,implausible,detected,specific,Colon,2.68E-21,0.078909288
+THY1,decline,variable,plausible,detected,specific,Skin,3.46E-21,-0.167677807
+PPT1,decline,variable,plausible,detected,specific,Skin,3.51E-21,0.173396728
+BLVRA,decline,variable,implausible,detected,broad,Lung,5.67E-21,0.06614597
+BAG3,decline,variable,implausible,detected,broad,Colon,5.94E-21,0.254331556
+ITGAV,decline,variable,plausible,detected,specific,Testis,5.94E-21,0.104117165
+SMAD4,decline,variable,implausible,detected,specific,Lung,1.95E-20,0.116429948
+GNG12,caution,variable,plausible,detected,specific,Cerebral cortex,2.37E-20,0.249847844
+CD44,decline,variable,plausible,detected,specific,Skin,3.98E-20,0.527834859
+VCP,decline,concordant,implausible,detected,broad,multiple,6.61E-20,0.053236334
+DDAH2,decline,not_in_atlas,implausible,detected,specific,multiple,8.27E-20,0.180101269
+GPCPD1,decline,not_in_atlas,implausible,detected,specific,multiple,8.61E-20,-0.183551644
+TRIM9,caution,not_in_atlas,implausible,detected,specific,multiple,9.04E-20,-0.093314073
+CTSD,decline,variable,plausible,detected,specific,Skin,1.03E-19,0.120266654
+GPC4,caution,variable,plausible,detected,specific,multiple,1.07E-19,0.139584801
+SRGAP2,decline,variable,plausible,detected,specific,Skin,1.36E-19,-0.075357433
+CHGA,decline,variable,plausible,detected,specific,Colon,1.45E-19,0.235625862
+DLG1,caution,variable,plausible,detected,broad,Skin,1.62E-19,-0.076324863
+NAGK,decline,variable,no_data,detected,specific,Skin,2.18E-19,0.106007204
+AK1,decline,variable,implausible,detected,specific,Testis,2.41E-19,0.14897387
+PLXDC2,caution,concordant,plausible,detected,broad,multiple,2.76E-19,0.189789685
+FAM49B,decline,not_in_atlas,no_data,not_in_panel,na,NA,3.74E-19,-0.093484006
+ASAP2,caution,concordant,plausible,detected,broad,Skin,3.88E-19,-0.091952367
+DYNC1LI1,decline,concordant,implausible,detected,broad,Testis,4.47E-19,-0.077684024
+PGLS,decline,concordant,implausible,detected,broad,multiple,5.06E-19,0.123453906
+ARHGEF2,decline,variable,implausible,detected,specific,Testis,5.28E-19,-0.122369155
+OLFM1,caution,not_in_atlas,plausible,detected,specific,multiple,6.28E-19,-0.269184759
+CAPN2,caution,variable,plausible,detected,specific,multiple,6.30E-19,0.165160141
+GPC5,caution,variable,plausible,detected,specific,Cerebral cortex,6.88E-19,0.156150997
+TPP1,decline,variable,no_data,detected,specific,Skin,7.57E-19,0.160091137
+SCGN,decline,variable,plausible,discordant,specific,Colon,1.15E-18,0.249016041
+CMBL,decline,not_in_atlas,implausible,detected,specific,multiple,1.17E-18,0.126840796
+BLVRB,decline,concordant,implausible,detected,broad,Skin,1.19E-18,0.141612816
+SYT12,decline,suppressed,plausible,detected,specific,Testis,2.17E-18,-0.261432702
+GLO1,decline,variable,no_data,detected,specific,Testis,2.39E-18,0.064687297
+HLA-DRA,decline,variable,plausible,detected,specific,Skin,3.41E-18,0.30734916
+ANXA5,caution,variable,no_data,detected,specific,multiple,3.90E-18,0.243326471
+PGD,decline,variable,implausible,detected,specific,Lung,5.25E-18,0.099928723
+PSAT1,decline,variable,no_data,detected,specific,Pancreas,5.54E-18,0.199012308
+GFRA2,caution,not_in_atlas,plausible,detected,specific,multiple,7.52E-18,-0.181676086
+PLCB1,decline,suppressed,implausible,detected,specific,multiple,8.31E-18,-0.172719519
+CAMK4,decline,variable,implausible,detected,specific,Cerebral cortex,8.89E-18,-0.15347419
+PLXNB1,decline,concordant,plausible,detected,specific,Testis,1.00E-17,0.134609651
+PPP1R7,decline,variable,implausible,detected,broad,Skin,1.40E-17,-0.064476421
+HSPB8,decline,concordant,implausible,detected,broad,Skin,2.65E-17,0.270334748
+HCN1,caution,variable,plausible,detected,specific,Cerebral cortex,3.16E-17,-0.151059907
+SH3BGRL,decline,variable,plausible,detected,specific,Spleen,3.18E-17,0.12816556
+GNAS,caution,not_in_atlas,plausible,detected,specific,multiple,3.41E-17,0.071979791
+PTPN1,decline,variable,plausible,detected,specific,Skin,3.62E-17,-0.065351945
+DNASE2,decline,variable,no_data,detected,specific,Colon,4.24E-17,0.105755645
+AKR1B1,decline,suppressed,implausible,discordant,specific,Skin,4.39E-17,0.0801423
+GLOD4,decline,concordant,implausible,detected,broad,Skin,4.45E-17,0.067791821
+NTNG1,caution,not_in_atlas,plausible,detected_1platform,specific,multiple,4.59E-17,-0.134062743
+NT5C2,decline,concordant,implausible,detected,specific,multiple,4.72E-17,0.098069304
+SLC4A10,caution,variable,plausible,detected,specific,Cerebral cortex,5.63E-17,-0.251689569
+CSTB,decline,suppressed,implausible,discordant,specific,multiple,5.63E-17,0.107192
+PABPC4,decline,variable,implausible,detected,broad,Testis,7.26E-17,-0.056703705
+CAP2,decline,variable,plausible,detected,specific,Heart muscle,9.67E-17,-0.123704606
+TAGLN3,decline,suppressed,no_data,detected,specific,Colon,1.03E-16,-0.151816319
+APOE,decline,variable,plausible,detected,specific,Skin,1.04E-16,0.343119542
+CORO1A,decline,variable,implausible,detected,specific,Skin,1.28E-16,-0.138139104
+RAB6A,decline,variable,implausible,detected,specific,Testis,1.44E-16,0.05411281
+CD99,decline,variable,plausible,detected,specific,Skin,1.50E-16,0.353092404
+DPYSL3,caution,variable,implausible,detected,specific,Cerebral cortex,1.75E-16,0.127690645
+PGM2,decline,not_in_atlas,implausible,detected,specific,multiple,1.89E-16,0.137077128
+SEC14L2,decline,concordant,implausible,detected,specific,Skin,2.62E-16,0.118116299
+SCRN1,decline,variable,implausible,detected,specific,Cerebral cortex,2.77E-16,0.058931007
+PRKG1,decline,concordant,implausible,detected,broad,Colon,3.58E-16,0.148925346
+NPC2,caution,variable,plausible,discordant,specific,multiple,3.89E-16,0.194421405
+SELENBP1,decline,variable,implausible,discordant,specific,Colon,4.46E-16,0.173886422
+UBA1,decline,concordant,implausible,detected,broad,Skin,5.30E-16,0.042118722
+ADIRF,decline,variable,implausible,detected,specific,Colon,5.41E-16,0.338900335
+LGALS3,decline,variable,plausible,detected,specific,Skin,6.22E-16,0.203697331
+CAPN1,caution,concordant,plausible,detected,broad,Skin,6.63E-16,0.063733326
+ITM2B,caution,variable,plausible,detected,broad,multiple,9.15E-16,0.069145812
+GNA11,caution,variable,plausible,detected,specific,multiple,1.03E-15,0.079409531
+HGS,decline,not_in_atlas,implausible,detected,specific,multiple,1.09E-15,-0.048226943
+EEF1A1,caution,concordant,plausible,detected,broad,Skin,1.21E-15,0.080574954
+FSD1,decline,suppressed,implausible,detected,specific,Testis,1.36E-15,-0.087518888
+IMPA1,decline,variable,implausible,detected,specific,Testis,1.79E-15,0.089578294
+PTN,decline,suppressed,plausible,detected,specific,multiple,2.02E-15,0.359865175
+COTL1,decline,variable,implausible,detected,specific,Spleen,2.12E-15,0.148441501
+UBE2V2,caution,not_in_atlas,no_data,detected,specific,multiple,2.34E-15,-0.053438592
+PHGDH,caution,concordant,no_data,detected,broad,Testis,3.20E-15,0.195329082
+ITGA6,decline,variable,plausible,detected,specific,Skin,4.73E-15,0.124916648
+SRI,decline,variable,implausible,detected,specific,Cerebral cortex,4.88E-15,0.09598215
+OLFM2,caution,not_in_atlas,plausible,detected,specific,multiple,4.97E-15,-0.164901885
+HABP2,caution,not_in_atlas,plausible,detected,specific,multiple,5.22E-15,0.084523887
+MSN,decline,variable,plausible,detected,specific,Skin,5.37E-15,0.162450191
+CAPS,decline,suppressed,implausible,discordant,specific,Lung,5.40E-15,0.494013029
+PRDX6,decline,concordant,implausible,detected,broad,Colon,5.59E-15,0.191962916
+PARK7,caution,concordant,plausible,detected,broad,Lung,6.05E-15,0.052638921
+GYG1,decline,concordant,implausible,detected,broad,Skin,8.21E-15,0.130338711
+DTNA,caution,variable,plausible,detected,specific,Cerebral cortex,8.67E-15,0.155351644
+BRINP1,decline,suppressed,implausible,discordant,specific,Cerebral cortex,9.29E-15,-0.10502254
+CRYL1,decline,variable,implausible,detected,specific,Skin,1.30E-14,0.150420349
+ITGB1,decline,suppressed,plausible,detected,specific,Skin,1.56E-14,0.157571608
+OLFM3,caution,not_in_atlas,plausible,detected,specific,multiple,1.63E-14,-0.229007466
+HNMT,decline,concordant,implausible,detected,broad,Skin,1.95E-14,0.212692189
+PAICS,caution,concordant,no_data,detected,broad,Skin,2.11E-14,0.074549081
+AHNAK,decline,not_in_atlas,implausible,detected,specific,multiple,2.13E-14,0.21132957
+PADI2,decline,variable,implausible,detected,specific,Cerebral cortex,2.42E-14,0.241726266
+ADD3,caution,concordant,plausible,detected,broad,Skin,3.42E-14,0.111318238
+LHPP,decline,variable,implausible,detected,specific,multiple,4.08E-14,0.119273583
+TKT,caution,variable,no_data,detected,broad,Skin,4.17E-14,0.107562271
+PGAM2,decline,variable,no_data,discordant,specific,Testis,5.03E-14,0.391019132
+MTAP,decline,concordant,implausible,discordant,specific,Skin,5.42E-14,0.097261315
+HSPB6,decline,variable,plausible,discordant,specific,Skin,6.12E-14,0.243594974
+WBP2,decline,concordant,implausible,detected,broad,multiple,6.65E-14,-0.110135668
+RTCB,decline,concordant,implausible,detected,broad,Skin,6.80E-14,0.03926704
+ABR,caution,variable,implausible,detected,broad,Cerebral cortex,7.54E-14,-0.08667434
+LDHB,decline,variable,implausible,detected,broad,multiple,1.02E-13,0.050576318
+KIAA1549L,caution,not_in_atlas,no_data,detected_1platform,specific,multiple,1.02E-13,-0.154422222
+CPNE3,caution,not_in_atlas,plausible,detected,specific,multiple,1.02E-13,0.117646093
+SHISA7,caution,not_in_atlas,plausible,detected_1platform,specific,multiple,1.22E-13,-0.184866777
+SNTA1,caution,variable,plausible,detected,specific,Cerebral cortex,1.22E-13,0.114179312
+TSPO,caution,not_in_atlas,plausible,detected,specific,multiple,1.34E-13,0.153704917
+MTHFD1,decline,concordant,implausible,detected,broad,Liver,1.61E-13,0.068708468
+ANKFY1,decline,variable,implausible,detected,specific,Testis,1.67E-13,0.059199659
+RBBP9,caution,variable,no_data,detected,specific,multiple,1.77E-13,0.088531161
+CPLX1,caution,variable,implausible,detected,specific,Cerebral cortex,1.79E-13,-0.207366487
+PCDHGC5,caution,low_expression,plausible,detected,specific,Cerebral cortex,1.90E-13,-0.109691271
+CPNE6,decline,variable,plausible,detected,specific,Testis,2.02E-13,0.138513627
+PHPT1,decline,concordant,implausible,detected,broad,Skin,2.04E-13,0.10861089
+UFC1,decline,variable,no_data,detected,specific,Lung,2.19E-13,0.068980666
+IKBKB,decline,concordant,implausible,detected,specific,Skin,2.25E-13,0.083044634
+NRBP1,caution,concordant,implausible,detected,broad,multiple,2.37E-13,-0.07755014
+IFI30,decline,concordant,plausible,discordant,specific,Skin,2.71E-13,0.256238439
+FRZB,caution,not_in_atlas,plausible,detected,specific,multiple,2.84E-13,0.330430788
+BACE1,decline,concordant,plausible,detected,specific,Skin,3.05E-13,0.089652232
+B4GAT1,caution,not_in_atlas,plausible,detected,specific,multiple,3.35E-13,0.079999399
+CDH10,caution,variable,plausible,detected,specific,Cerebral cortex,4.51E-13,-0.142263001
+CSRP1,decline,not_in_atlas,implausible,detected,specific,multiple,4.75E-13,0.176190113
+GGA1,decline,variable,implausible,detected,specific,Skin,5.16E-13,-0.052104237
+AGRN,decline,variable,plausible,detected,specific,Lung,5.22E-13,0.089610511
+MAPRE3,decline,not_in_atlas,implausible,detected,specific,multiple,5.77E-13,-0.077509721
+FZD7,caution,concordant,plausible,detected,broad,Cerebral cortex,5.86E-13,0.202421065
+OTUB1,decline,concordant,implausible,detected,specific,Skin,6.06E-13,-0.061970931
+PSMD9,caution,variable,no_data,detected,broad,Skin,6.07E-13,0.082239631
+RHOB,caution,not_in_atlas,plausible,detected,specific,multiple,6.79E-13,-0.074398957
+STAT3,decline,variable,implausible,detected,broad,Skin,8.06E-13,0.088933247
+ASAH1,decline,concordant,plausible,detected,specific,Lung,8.18E-13,0.141225412
+SORCS3,caution,not_in_atlas,plausible,detected,specific,multiple,9.40E-13,-0.092883226
+STX1A,caution,variable,plausible,detected,specific,Cerebral cortex,9.44E-13,-0.15134484
+PDP1,decline,not_in_atlas,implausible,detected,specific,multiple,9.54E-13,-0.08717096
+GSTP1,decline,variable,implausible,detected,specific,multiple,9.94E-13,0.126121458
+PDHX,decline,concordant,implausible,detected,broad,Colon,9.99E-13,-0.137391494
+PDYN,caution,variable,plausible,discordant,specific,Cerebral cortex,1.01E-12,0.277270971
+BIRC2,decline,variable,implausible,detected,specific,Testis,1.09E-12,-0.064459165
+RALA,decline,concordant,plausible,detected,specific,Skin,1.09E-12,-0.065718896
+STMN3,decline,suppressed,implausible,detected,specific,Colon,1.46E-12,-0.128590547
+IDH1,decline,variable,implausible,discordant,specific,Skin,1.62E-12,0.0951734
+EZR,caution,variable,plausible,detected,broad,Skin,1.69E-12,0.125272757
+FIS1,caution,concordant,plausible,detected,broad,multiple,1.77E-12,-0.060719786
+DNAJC6,decline,suppressed,implausible,detected,specific,Cerebral cortex,1.84E-12,-0.086044263
+PLXNB2,caution,not_in_atlas,plausible,detected,specific,multiple,2.39E-12,0.0904896
+AMPD2,caution,variable,no_data,detected,specific,Cerebral cortex,2.41E-12,0.095415379
+ADAM17,caution,concordant,plausible,detected,broad,Skin,2.70E-12,0.086453853
+ANXA4,decline,variable,no_data,detected,specific,Skin,2.75E-12,0.151652482
+PYGB,decline,variable,no_data,detected,specific,Testis,3.12E-12,0.093192163
+ARHGDIA,decline,concordant,implausible,detected,broad,multiple,3.27E-12,-0.05610537
+CYCS,decline,concordant,implausible,detected,broad,Skin,3.34E-12,-0.15146678
+WDR1,caution,concordant,implausible,detected,broad,Cerebral cortex,3.52E-12,0.066064798
+BSG,decline,variable,plausible,detected,specific,Colon,3.72E-12,-0.063664053
+FBXO2,decline,variable,implausible,detected,specific,Cerebral cortex,3.75E-12,0.083604979
+SH2D3C,decline,variable,plausible,discordant,specific,Spleen,3.85E-12,-0.096165031
+ANP32B,decline,concordant,implausible,detected,broad,Skin,3.87E-12,0.112015032
+SORD,decline,variable,plausible,discordant,specific,Liver,4.18E-12,0.143110569
+STARD10,caution,not_in_atlas,implausible,detected,specific,multiple,4.18E-12,0.062587746
+RPS27A,decline,concordant,implausible,detected,broad,Skin,4.67E-12,0.086755761
+LRP1,caution,variable,plausible,detected,specific,multiple,5.95E-12,0.083338888
+GPR158,caution,not_in_atlas,plausible,detected,specific,multiple,6.24E-12,-0.134259569
+ANXA1,decline,variable,plausible,detected,specific,Skin,6.52E-12,0.308600895
+LAMP1,caution,concordant,plausible,detected,broad,Skin,6.68E-12,0.105960106
+DPP6,decline,suppressed,plausible,detected,specific,Cerebral cortex,7.08E-12,-0.162349166
+ALDH9A1,decline,concordant,implausible,detected,broad,Cerebral cortex,8.89E-12,0.12085
+FABP5,decline,variable,plausible,discordant,specific,Skin,1.01E-11,0.184269553
+MLC1,decline,suppressed,plausible,detected,specific,Cerebral cortex,1.11E-11,0.184938512
+WARS,decline,not_in_atlas,no_data,not_in_panel,na,NA,1.18E-11,-0.101432821
+TPBG,caution,variable,plausible,detected,broad,Skin,1.20E-11,-0.150629618
+Sep-02,decline,not_in_atlas,no_data,not_in_panel,na,NA,1.24E-11,0.095924363
+CPE,decline,variable,plausible,detected,specific,Colon,1.28E-11,0.136502097
+TUBB2B,decline,variable,implausible,detected,specific,Testis,1.28E-11,0.17036033
+GALNT16,decline,variable,plausible,detected,specific,Skin,1.43E-11,0.095992541
+PPP5C,caution,variable,plausible,detected,broad,multiple,1.88E-11,-0.068230252
+NDRG4,decline,suppressed,implausible,discordant,specific,Testis,1.92E-11,0.10041025
+ABHD14B,decline,concordant,implausible,detected,broad,Skin,2.01E-11,0.142983283
+MAP2K4,decline,variable,implausible,detected,specific,Cerebral cortex,2.03E-11,-0.070401638
+BCL2L2,caution,concordant,no_data,discordant,broad,Testis,2.07E-11,-0.06558071
+AKR1A1,caution,variable,plausible,discordant,specific,multiple,2.34E-11,0.091584417
+OSTM1,caution,not_in_atlas,plausible,detected,specific,multiple,2.46E-11,0.07169993
+CYGB,decline,variable,implausible,detected,specific,multiple,2.47E-11,0.089583951
+PARVA,caution,concordant,plausible,detected,broad,Cerebral cortex,2.53E-11,0.108885681
+EHD1,decline,variable,plausible,detected,specific,Colon,2.60E-11,0.060875859
+VIM,decline,variable,plausible,detected,specific,Skin,2.68E-11,0.363601385
+UBE2V1,decline,not_in_atlas,implausible,detected_1platform,specific,multiple,2.80E-11,-0.040595334
+ASL,decline,suppressed,no_data,discordant,specific,Liver,3.01E-11,0.093651402
+PTPRD,caution,not_in_atlas,plausible,detected,specific,multiple,3.01E-11,-0.050186525
+PSMA7,decline,concordant,implausible,detected,broad,Skin,3.42E-11,0.047175486
+LINGO1,decline,suppressed,plausible,detected,specific,Cerebral cortex,3.78E-11,-0.131214324
+TXNRD1,decline,concordant,implausible,detected,broad,Cerebral cortex,3.86E-11,0.065535231
+UBE2I,decline,variable,implausible,detected,specific,Skin,3.97E-11,0.059037879
+BMPER,caution,not_in_atlas,plausible,detected,specific,multiple,4.32E-11,0.11924119
+HSPD1,decline,concordant,implausible,detected,specific,Skin,4.32E-11,-0.084430491
+PTGDS,caution,not_in_atlas,plausible,detected,specific,multiple,4.39E-11,0.202288012
+PSMA3,decline,variable,implausible,detected,specific,Colon,4.85E-11,0.046758468
+AGFG1,decline,concordant,implausible,detected,specific,Skin,5.31E-11,-0.044347581
+CCNYL1,decline,variable,plausible,detected,specific,Skin,5.32E-11,-0.092736912
+PSMB9,decline,variable,implausible,detected,specific,Skin,5.57E-11,0.137843449
+LRFN4,caution,variable,plausible,detected,specific,Cerebral cortex,5.61E-11,-0.09356898
+HNRNPM,decline,concordant,implausible,detected,broad,Skin,5.73E-11,0.059945884
+RAB13,caution,variable,plausible,detected,specific,multiple,5.84E-11,0.098261922
+PCSK1,decline,variable,implausible,detected,specific,Cerebral cortex,5.88E-11,-0.186914741
+S100A4,decline,variable,plausible,discordant,specific,Skin,6.08E-11,0.304573059
+PSMA1,decline,concordant,implausible,detected,broad,Skin,6.26E-11,0.046329509
+NUTF2,decline,variable,implausible,detected,specific,multiple,6.53E-11,0.047771817
+PREP,decline,concordant,implausible,detected,broad,Colon,6.72E-11,-0.07058733
+PRDX3,decline,concordant,implausible,detected,broad,Skin,7.15E-11,-0.08112054
+ASTN1,caution,not_in_atlas,plausible,detected_1platform,specific,multiple,7.16E-11,-0.087581053
+PTTG1IP,caution,not_in_atlas,plausible,detected,specific,multiple,8.66E-11,0.127127267
+PLXNA1,caution,not_in_atlas,plausible,detected,specific,multiple,9.22E-11,-0.11981561
+ILK,decline,variable,plausible,detected,specific,Lung,9.43E-11,0.108494019
+PDLIM5,decline,variable,implausible,discordant,specific,Heart muscle,1.00E-10,0.124965559
+CSNK2A1,decline,concordant,implausible,detected,broad,Testis,1.08E-10,-0.050342816
+CACHD1,caution,not_in_atlas,plausible,detected,specific,multiple,1.09E-10,0.091391789
+PGM1,decline,variable,implausible,detected,specific,Liver,1.18E-10,0.084212525
+GCHFR,decline,variable,implausible,detected,specific,multiple,1.33E-10,0.100383825
+SHMT2,decline,variable,implausible,detected,specific,multiple,1.37E-10,-0.096904815
+AQP4,caution,variable,plausible,detected,specific,Cerebellum,1.52E-10,0.179592146
+S100A1,decline,variable,implausible,detected,specific,Skin,1.71E-10,0.114653425
+CTSF,caution,variable,no_data,detected,specific,Cerebral cortex,1.75E-10,0.089133184
+CDH2,decline,variable,plausible,detected,specific,Liver,1.77E-10,0.057962052
+RAB18,caution,not_in_atlas,plausible,detected,specific,multiple,1.92E-10,-0.041813887
+G6PD,decline,variable,implausible,detected,specific,multiple,1.97E-10,0.076019984
+PSMB1,decline,concordant,implausible,detected,broad,Skin,2.01E-10,0.044047426
+AGAP2,decline,concordant,implausible,detected,specific,Cerebral cortex,2.02E-10,-0.098882562
+CTGF,decline,not_in_atlas,no_data,not_in_panel,na,NA,2.40E-10,0.12236134
+PDLIM4,caution,not_in_atlas,implausible,detected,specific,multiple,2.52E-10,0.170219572
+MEGF10,caution,not_in_atlas,plausible,detected_1platform,specific,multiple,2.64E-10,0.066413576
+NDUFV2,decline,variable,implausible,detected,specific,Skin,2.97E-10,-0.125772348
+H1F0,decline,not_in_atlas,no_data,not_in_panel,na,NA,3.04E-10,0.190814711
+RBM39,decline,concordant,implausible,detected,broad,Skin,3.19E-10,0.057795351
+CTSB,caution,variable,plausible,detected,broad,Skin,3.27E-10,0.090375746
+VWC2,caution,variable,plausible,discordant,specific,multiple,3.37E-10,-0.107807069
+SNTB1,caution,not_in_atlas,plausible,detected,specific,multiple,3.52E-10,0.114688756
+JAK2,decline,variable,implausible,detected,specific,Colon,3.57E-10,0.083336637
+PSMA4,decline,variable,implausible,detected,specific,Colon,3.75E-10,0.044330751
+ALAD,decline,variable,implausible,detected,specific,Testis,3.78E-10,0.119675433
+ARL3,caution,variable,implausible,detected,broad,multiple,3.90E-10,0.059151229
+PCP4L1,decline,variable,no_data,detected,specific,Spleen,4.03E-10,-0.157946172
+ARFGAP2,decline,concordant,implausible,detected,broad,Skin,4.20E-10,-0.064602582
+CRMP1,decline,suppressed,implausible,detected,specific,Cerebral cortex,4.61E-10,-0.083260578
+GTF2I,decline,concordant,implausible,detected,broad,Colon,4.77E-10,0.053172053
+TRHDE,caution,not_in_atlas,plausible,detected,specific,multiple,5.11E-10,-0.091013662
+ACVR1B,decline,suppressed,plausible,discordant,specific,multiple,5.25E-10,0.093113886
+RTN1,decline,suppressed,plausible,detected,specific,Cerebral cortex,5.25E-10,-0.083803443
+TNR,decline,suppressed,plausible,detected,specific,Testis,5.32E-10,-0.057884991
+SMAP1,caution,concordant,plausible,detected,broad,Testis,5.40E-10,-0.076667342
+DYNLL2,decline,not_in_atlas,implausible,detected,specific,multiple,5.74E-10,-0.059746165
+RUFY1,caution,concordant,no_data,detected,broad,Colon,5.83E-10,0.053295734
+ERLIN2,caution,concordant,plausible,detected,broad,Testis,6.58E-10,0.1102664
+CTNNA1,caution,concordant,plausible,detected,broad,Skin,7.88E-10,0.103445443
+MAPT,decline,variable,plausible,detected,specific,Colon,8.43E-10,0.143667507
+SNX17,decline,variable,implausible,detected,broad,Skin,8.71E-10,0.049605931
+LY6E,decline,not_in_atlas,plausible,coverage_limited,specific,Testis,9.76E-10,-0.174841789
+DLD,caution,concordant,implausible,detected,broad,Testis,1.07E-09,-0.111531347
+TGFBR3,decline,variable,plausible,detected,specific,Testis,1.11E-09,0.096716809
+GAS7,decline,variable,implausible,detected,specific,Cerebral cortex,1.45E-09,-0.101512054
+APLP2,caution,concordant,plausible,detected,broad,Skin,1.66E-09,0.059411039
+ASTN2,caution,not_in_atlas,plausible,detected,specific,multiple,1.67E-09,-0.066298089
+RGS7,decline,suppressed,plausible,detected,specific,Cerebral cortex,1.81E-09,-0.121009417
+IGBP1,decline,concordant,implausible,detected,broad,Stomach,1.95E-09,-0.04241586
+S100A10,decline,variable,no_data,detected,specific,Skin,2.04E-09,0.272588363
+LRTM2,caution,not_in_atlas,plausible,detected_1platform,specific,multiple,2.08E-09,-0.104542672
+RDH13,decline,variable,implausible,discordant,specific,Testis,2.13E-09,-0.123230236
+ALPL,decline,variable,plausible,detected,specific,Colon,2.16E-09,-0.147388527
+LYNX1,decline,not_in_atlas,plausible,discordant,specific,Skin,2.16E-09,-0.09625394
+PNPO,caution,variable,no_data,detected,specific,Cerebral cortex,2.16E-09,0.087032892
+DNPH1,decline,variable,implausible,detected,broad,Skin,2.17E-09,0.066569599
+TBK1,decline,not_in_atlas,implausible,detected,specific,multiple,2.18E-09,-0.044372688
+NDUFAF8,decline,not_in_atlas,implausible,discordant,specific,multiple,2.31E-09,-0.115995788
+ATG3,decline,concordant,implausible,detected,broad,Testis,2.39E-09,0.04116983
+UNC5B,caution,variable,plausible,detected,specific,multiple,2.43E-09,0.083576371
+LDHA,decline,not_in_atlas,implausible,detected_1platform,specific,multiple,2.48E-09,-0.063624829
+DARS,decline,not_in_atlas,no_data,not_in_panel,na,NA,2.48E-09,0.038001526
+NDRG2,caution,variable,implausible,detected,specific,Cerebral cortex,2.50E-09,-0.094832318
+PTGR2,decline,variable,implausible,detected,specific,multiple,2.55E-09,0.118117501
+VASN,caution,not_in_atlas,plausible,detected,specific,multiple,2.59E-09,0.102627781
+SMC1A,decline,concordant,implausible,detected,broad,Skin,2.82E-09,0.081629245
+PSMA2,decline,not_in_atlas,implausible,detected_1platform,specific,multiple,2.87E-09,0.040211941
+ISOC1,caution,not_in_atlas,no_data,detected,specific,multiple,2.87E-09,0.079573644
+NHP2,decline,variable,implausible,detected,specific,Skin,2.95E-09,0.058281632
+NAV1,caution,variable,implausible,detected,broad,Testis,3.03E-09,-0.051282731
+BOLA3,decline,not_in_atlas,implausible,detected,specific,multiple,3.05E-09,-0.100803449
+EVL,decline,variable,implausible,detected,specific,Skin,3.46E-09,-0.055709173
+ATP1B1,decline,variable,plausible,detected,specific,Colon,3.82E-09,-0.08897302
+HEPACAM,accept,concordant,plausible,detected,specific,Cerebral cortex,4.06E-09,0.149023844
+PSME1,decline,concordant,no_data,detected,specific,Skin,4.32E-09,0.09123037
+GRK5,caution,variable,plausible,detected,specific,Cerebral cortex,4.52E-09,-0.07632345
+AIP,decline,concordant,implausible,detected,broad,Skin,4.82E-09,0.047405026
+MAPK8,caution,concordant,implausible,detected,broad,Colon,4.89E-09,-0.074840626
+DAPK1,decline,concordant,implausible,detected,specific,Skin,5.06E-09,0.056007066
+ADGRB2,caution,not_in_atlas,plausible,coverage_limited,specific,multiple,5.08E-09,-0.087546319
+DAG1,decline,variable,plausible,detected,specific,Testis,5.31E-09,0.060809607
+RPE,caution,concordant,no_data,detected,broad,Skin,5.42E-09,0.091696615
+PKM,decline,not_in_atlas,implausible,detected,specific,multiple,5.43E-09,0.036393865
+AKT3,decline,concordant,implausible,detected,broad,Cerebral cortex,5.66E-09,-0.047896724
+PLXNA4,decline,suppressed,plausible,discordant,specific,Lung,5.79E-09,-0.099763645
+PABPN1,decline,concordant,implausible,detected,broad,Skin,5.85E-09,0.050225392
+PICK1,decline,variable,implausible,detected,specific,Testis,6.08E-09,-0.068742124
+FBLN1,decline,variable,plausible,detected,specific,Skin,7.04E-09,0.193082043
+ANXA2,decline,variable,plausible,detected,specific,Skin,7.17E-09,0.258180323
+NT5C,decline,variable,implausible,detected,specific,Cerebral cortex,7.54E-09,0.114097665
+SHISA4,caution,not_in_atlas,plausible,detected,specific,multiple,7.68E-09,-0.093026968
+CACNA2D1,caution,variable,plausible,detected,specific,multiple,7.71E-09,-0.084953305
+EIF4H,decline,concordant,implausible,detected,broad,Testis,7.76E-09,-0.047817542
+DBNL,caution,variable,plausible,detected,specific,multiple,7.79E-09,-0.066696227
+CHP1,caution,concordant,plausible,detected,broad,multiple,7.86E-09,-0.070424637
+ITGB2,decline,variable,plausible,detected,specific,Skin,8.29E-09,0.117256683
+HNRNPH3,decline,not_in_atlas,implausible,detected,specific,multiple,8.30E-09,0.053607202
+GPHN,caution,variable,plausible,detected,specific,Cerebral cortex,8.44E-09,-0.072972781
+IL1RAPL1,caution,not_in_atlas,plausible,detected_1platform,specific,multiple,8.50E-09,-0.062864954
+TIPRL,decline,concordant,implausible,detected,broad,Colon,8.72E-09,-0.050375233
+DNAJC3,decline,not_in_atlas,implausible,detected,specific,multiple,9.16E-09,-0.051742759
+HS6ST3,caution,not_in_atlas,plausible,discordant,specific,multiple,1.14E-08,-0.116464135
+RPL5,decline,concordant,implausible,detected,broad,multiple,1.16E-08,-0.051795733
+HDGF,caution,concordant,plausible,detected,broad,Testis,1.16E-08,0.086999152
+PPME1,caution,not_in_atlas,no_data,detected,specific,multiple,1.18E-08,-0.045183882
+TPT1,decline,variable,implausible,detected,specific,Skin,1.21E-08,-0.050036314
+SERPINE2,caution,not_in_atlas,plausible,detected,specific,multiple,1.25E-08,-0.133404823
+ACAT2,decline,variable,implausible,detected,broad,Colon,1.29E-08,0.076571644
+MRPL38,decline,variable,implausible,detected,broad,Skin,1.30E-08,-0.083408369
+HRAS,decline,variable,plausible,detected,specific,Colon,1.35E-08,-0.057010435
+PEBP1,decline,variable,implausible,detected,specific,multiple,1.36E-08,0.037966979
+SCPEP1,caution,variable,plausible,detected,specific,multiple,1.36E-08,0.065017939
+HCN2,caution,not_in_atlas,plausible,detected,specific,multiple,1.36E-08,-0.092154908
+RNPEP,caution,variable,plausible,detected,broad,Skin,1.45E-08,0.104527216
+SPP1,caution,variable,plausible,discordant,specific,multiple,1.53E-08,0.260928303
+ITM2C,caution,not_in_atlas,plausible,detected,specific,multiple,1.60E-08,0.070678792
+PHYHIPL,caution,not_in_atlas,no_data,detected,specific,multiple,1.67E-08,-0.049812785
+ST13,decline,concordant,implausible,detected,broad,Testis,1.71E-08,-0.054217675
+RTN4R,caution,not_in_atlas,plausible,discordant,specific,multiple,1.72E-08,-0.069790495
+EPN1,caution,variable,plausible,detected,specific,multiple,1.74E-08,-0.07704833
+SORCS1,caution,variable,plausible,discordant,specific,multiple,1.74E-08,-0.067633094
+DLAT,decline,concordant,implausible,detected,specific,Testis,1.78E-08,-0.10206148
+CLIC1,decline,variable,plausible,discordant,specific,Skin,1.79E-08,0.152207707
+SCN2B,caution,not_in_atlas,plausible,detected,specific,multiple,1.81E-08,-0.081025403
+CDC34,decline,concordant,implausible,detected,broad,Cerebral cortex,1.88E-08,-0.06732055
+MTMR7,decline,not_in_atlas,implausible,detected_1platform,specific,multiple,1.88E-08,-0.064590928
+CRYM,decline,variable,implausible,detected,specific,Cerebral cortex,1.92E-08,-0.118146966
+NHLRC2,decline,concordant,implausible,detected,broad,Cerebral cortex,1.95E-08,0.060034903
+BRD2,decline,variable,implausible,detected,specific,Testis,2.01E-08,0.096666488
+GABARAP,caution,not_in_atlas,implausible,detected,specific,multiple,2.08E-08,0.082162402
+HSPA8,caution,not_in_atlas,plausible,detected,specific,multiple,2.32E-08,-0.041188305
+PDLIM3,decline,suppressed,implausible,discordant,specific,Heart muscle,2.39E-08,0.123756206
+VCAN,decline,variable,plausible,discordant,specific,Lung,2.49E-08,0.249094262
+C4orf48,decline,not_in_atlas,no_data,not_in_panel,na,NA,3.08E-08,0.103131327
+ARL8B,caution,variable,implausible,detected,specific,Cerebral cortex,3.22E-08,0.042822723
+PLEKHA7,decline,concordant,implausible,detected,broad,multiple,3.24E-08,0.100210789
+EPHB2,caution,concordant,plausible,detected,broad,Cerebral cortex,3.27E-08,-0.046111891
+SYAP1,caution,variable,plausible,detected,broad,Testis,3.37E-08,-0.069580492
+CRKL,caution,not_in_atlas,no_data,detected,specific,multiple,3.53E-08,0.0311457
+NSFL1C,decline,concordant,implausible,detected,specific,Skin,3.66E-08,0.038504094
+GRB2,decline,concordant,implausible,detected,specific,Cerebral cortex,3.72E-08,0.035578447
+MAT2B,caution,not_in_atlas,no_data,detected,specific,multiple,3.74E-08,0.023537758
+CBLN4,caution,not_in_atlas,plausible,detected_1platform,specific,multiple,4.05E-08,-0.160167822
+PECAM1,decline,variable,plausible,detected,specific,Lung,4.16E-08,0.100961694
+USP25,decline,concordant,implausible,detected,broad,multiple,4.31E-08,-0.046253226
+EFNB1,caution,not_in_atlas,plausible,detected,specific,multiple,4.40E-08,0.097254433
+MAGOHB,decline,not_in_atlas,implausible,detected,specific,multiple,4.63E-08,0.04725704
+GRN,caution,not_in_atlas,plausible,detected,specific,multiple,4.75E-08,0.125008173
+BLOC1S1,decline,concordant,implausible,discordant,specific,multiple,4.81E-08,0.033660409
+GNA13,caution,variable,plausible,detected,broad,Skin,5.02E-08,0.106444829
+IQGAP1,caution,variable,plausible,detected,broad,Skin,5.25E-08,0.101474602
+TKFC,decline,variable,no_data,discordant,specific,Liver,5.25E-08,0.066604631
+PDCD6IP,caution,variable,plausible,detected,broad,Skin,5.30E-08,-0.037002631
+PRKRA,decline,variable,implausible,detected,specific,multiple,5.32E-08,-0.092732598
+MB21D2,decline,variable,no_data,discordant,specific,Stomach,5.51E-08,0.06986235
+GPI,caution,concordant,plausible,detected,broad,Skin,6.59E-08,0.050051706
+TAC3,decline,suppressed,plausible,coverage_limited,specific,Appendix,6.91E-08,0.1325599
+TBCC,caution,concordant,implausible,detected,broad,Testis,6.91E-08,-0.045465332
+TSG101,decline,concordant,implausible,detected,broad,Skin,7.12E-08,-0.030172866
+CFDP1,decline,concordant,implausible,detected,broad,Skin,7.47E-08,0.100218226
+ATP1B2,decline,suppressed,plausible,detected,specific,Cerebral cortex,7.57E-08,-0.079117955
+DNAJB11,decline,concordant,implausible,detected,broad,Testis,7.59E-08,-0.059995726
+S100B,decline,variable,plausible,detected,specific,Skin,7.80E-08,0.199422773
+IL1RAP,caution,not_in_atlas,plausible,detected,specific,multiple,8.50E-08,-0.054422958
+TMOD3,decline,concordant,implausible,detected,broad,Skin,8.68E-08,0.091274703
+TMEM198,decline,variable,plausible,detected,specific,Kidney,9.41E-08,-0.093510122
+MTPAP,decline,concordant,implausible,detected,broad,Skin,9.53E-08,-0.062528537
+SRA1,decline,concordant,implausible,detected,broad,Skin,9.91E-08,-0.073584929
+CA4,caution,variable,plausible,detected,specific,multiple,9.93E-08,-0.16539507
+PCSK2,decline,suppressed,plausible,discordant,specific,Adrenal gland,1.01E-07,0.093589868
+DDAH1,decline,variable,no_data,detected,specific,Testis,1.03E-07,0.041191057
+APOD,decline,variable,plausible,detected,specific,Skin,1.10E-07,0.15923654
+IMMT,decline,variable,plausible,detected,specific,Stomach,1.12E-07,-0.080334004
+GGCT,caution,concordant,no_data,detected,broad,Colon,1.14E-07,-0.069107958
+ERP44,decline,concordant,implausible,detected,broad,Testis,1.15E-07,-0.042766607
+CDH8,caution,variable,plausible,detected,specific,Cerebral cortex,1.23E-07,-0.112503142
+SMAD5,decline,variable,implausible,discordant,specific,Skin,1.27E-07,0.067918195
+C1QC,decline,variable,plausible,detected,specific,Skin,1.28E-07,0.199516887
+GREM2,decline,suppressed,plausible,discordant,specific,multiple,1.28E-07,0.095632037
+PSMA5,decline,concordant,implausible,detected,broad,Skin,1.35E-07,0.034840366
+EIF4G3,decline,variable,no_data,detected,specific,Testis,1.60E-07,-0.045119801
+TJP2,decline,variable,plausible,detected,specific,Skin,1.62E-07,0.166543536
+PSMB3,decline,concordant,implausible,detected,broad,Skin,1.75E-07,0.048355743
+SH3PXD2B,decline,variable,implausible,detected,specific,Skin,1.76E-07,0.085386605
+RRAGC,decline,concordant,implausible,detected,broad,Testis,1.82E-07,0.043377889
+NELL2,caution,not_in_atlas,plausible,detected,specific,multiple,1.89E-07,0.087183656
+NEURL1,decline,suppressed,plausible,detected,specific,multiple,2.19E-07,-0.106144371
+UGGT1,decline,variable,implausible,detected,broad,Colon,2.41E-07,-0.038692742
+HLA-DRB1,decline,variable,plausible,discordant,specific,Lung,2.49E-07,0.256995413
+ADGRB1,caution,not_in_atlas,plausible,detected,specific,multiple,2.58E-07,-0.094218549
+NECAB1,decline,variable,implausible,detected,specific,Cerebral cortex,2.71E-07,-0.099076314
+CTSZ,decline,variable,no_data,detected,specific,Skin,2.72E-07,0.112585103
+ADGRL1,caution,not_in_atlas,plausible,detected,specific,multiple,2.79E-07,-0.081080678
+BPNT1,caution,variable,no_data,detected,broad,Testis,2.79E-07,0.042601803
+MAGED1,caution,not_in_atlas,plausible,detected,specific,multiple,2.84E-07,-0.07015839
+RAP1GDS1,decline,variable,implausible,detected,specific,Cerebral cortex,2.89E-07,-0.043598201
+CNTN1,decline,suppressed,plausible,detected,specific,Cerebral cortex,2.94E-07,-0.044891952
+TPPP3,decline,variable,implausible,detected,specific,Lung,2.98E-07,0.181791852
+CADM2,decline,suppressed,plausible,detected,specific,Cerebral cortex,3.07E-07,-0.077914253
+CDKN2C,caution,concordant,no_data,detected,broad,Stomach,3.08E-07,0.106058498
+GGA3,decline,concordant,implausible,detected,specific,multiple,3.29E-07,-0.060407612
+EPHA5,caution,not_in_atlas,plausible,discordant,specific,multiple,3.33E-07,-0.065925394
+IGF1R,caution,concordant,plausible,detected,broad,Cerebral cortex,3.41E-07,0.046752267
+CNDP2,decline,variable,implausible,detected,specific,Skin,3.42E-07,0.099201553
+PCDHAC2,caution,not_in_atlas,plausible,detected_1platform,specific,multiple,3.52E-07,-0.057246724
+LINGO2,caution,variable,plausible,detected,specific,Cerebral cortex,3.53E-07,-0.089082602
+KATNAL1,decline,not_in_atlas,implausible,detected,specific,multiple,3.69E-07,-0.049704693
+C1QB,decline,suppressed,no_data,discordant,specific,multiple,3.74E-07,0.18266547
+RABEP1,decline,concordant,implausible,detected,broad,multiple,3.77E-07,-0.032664249
+CD200,caution,variable,plausible,detected,specific,Cerebral cortex,4.15E-07,-0.092197411
+NUCB1,caution,concordant,plausible,detected,broad,Skin,4.24E-07,-0.05097749
+TPR,decline,concordant,implausible,detected,broad,Skin,4.31E-07,0.037507564
+GSK3A,caution,concordant,no_data,detected,broad,Cerebral cortex,4.37E-07,-0.058977181
+LACTB2,decline,variable,implausible,detected,broad,Cerebral cortex,4.44E-07,0.055486095
+GBE1,caution,concordant,no_data,detected,broad,Skin,4.62E-07,0.047671795
+IMPDH2,decline,concordant,implausible,detected,broad,Colon,4.80E-07,0.057393318
+RNF150,caution,not_in_atlas,plausible,detected_1platform,specific,multiple,4.94E-07,-0.095967813
+PPP1R9B,caution,concordant,plausible,detected,broad,Stomach,5.30E-07,-0.090789853
+CNN3,caution,concordant,no_data,detected,broad,Skin,5.56E-07,0.113882566
+AKR7A2,decline,concordant,implausible,detected,specific,multiple,5.73E-07,0.078766872
+DBNDD1,caution,not_in_atlas,no_data,detected_1platform,specific,multiple,6.24E-07,-0.076594998
+LRRTM4,caution,not_in_atlas,plausible,detected_1platform,specific,multiple,6.58E-07,-0.090708473
+CADM3,decline,suppressed,plausible,detected,specific,multiple,7.03E-07,-0.081333998
+PPP2R1A,caution,not_in_atlas,plausible,detected,specific,multiple,7.36E-07,-0.038615015
+S100A11,decline,variable,implausible,detected,specific,Lung,7.37E-07,0.18193961
+NCAM2,decline,suppressed,plausible,detected,specific,Colon,7.48E-07,0.060711676
+THAP4,decline,not_in_atlas,implausible,detected,specific,multiple,7.48E-07,0.12659922
+HDHD2,caution,concordant,no_data,detected,broad,Testis,7.52E-07,0.047933401
+NIF3L1,decline,concordant,implausible,detected,broad,Testis,7.64E-07,0.038484128
+MRPL12,decline,concordant,implausible,discordant,broad,multiple,7.68E-07,-0.097580686
+LRRC59,decline,variable,plausible,detected,specific,Skin,7.69E-07,-0.051477743
+TENM4,decline,suppressed,plausible,detected,specific,Cerebral cortex,7.71E-07,-0.05437793
+TGFBI,decline,suppressed,plausible,discordant,specific,Colon,7.72E-07,0.197299095
+PAFAH1B1,caution,concordant,implausible,detected,broad,Testis,7.98E-07,-0.024338884
+TLN1,caution,concordant,implausible,detected,broad,Skin,8.05E-07,0.083771107
+CD59,decline,variable,plausible,detected,specific,Skin,8.20E-07,0.049838273
+STMN2,caution,not_in_atlas,implausible,detected,specific,multiple,8.22E-07,-0.083358709
+COX6C,caution,concordant,plausible,detected,broad,Skin,8.26E-07,-0.11653842
+TUBB2A,decline,variable,implausible,detected,specific,Skin,8.68E-07,-0.048423647
+PTP4A2,caution,not_in_atlas,plausible,detected,specific,multiple,9.58E-07,0.043249689
+TPD52L2,caution,concordant,no_data,detected,broad,Spleen,9.99E-07,0.038900588
+NRCAM,decline,suppressed,plausible,detected,specific,Cerebral cortex,1.12E-06,-0.067477036
+TSN,decline,not_in_atlas,implausible,detected,specific,multiple,1.14E-06,0.071695697
+UBE2L3,decline,concordant,implausible,detected,specific,Testis,1.21E-06,0.034938547
+NBR1,decline,variable,implausible,discordant,specific,multiple,1.23E-06,0.066169941
+ECHS1,decline,concordant,implausible,detected,broad,Skin,1.35E-06,-0.084662754
+SFN,decline,variable,plausible,discordant,specific,Skin,1.36E-06,0.259921475
+DNAJC19,caution,variable,plausible,detected,specific,multiple,1.36E-06,-0.068540457
+EFNA3,caution,not_in_atlas,plausible,detected,specific,multiple,1.43E-06,-0.106936774
+SEL1L,caution,concordant,plausible,detected,broad,Pancreas,1.47E-06,-0.045709357
+PYCARD,decline,variable,implausible,detected,specific,Skin,1.53E-06,0.090938894
+H2AFX,decline,not_in_atlas,no_data,not_in_panel,na,NA,1.55E-06,0.131365237
+PTGR1,decline,variable,implausible,detected,specific,multiple,1.60E-06,0.111090834
+CHMP3,decline,concordant,implausible,discordant,broad,Skin,1.61E-06,0.034062806
+SOD1,decline,concordant,implausible,detected,specific,multiple,1.65E-06,0.060477994
+COX5A,decline,concordant,implausible,detected,broad,Skin,1.69E-06,-0.104728824
+MAN2A2,caution,not_in_atlas,plausible,detected,specific,multiple,1.70E-06,0.036845469
+CAMK2G,decline,variable,implausible,detected,specific,Cerebral cortex,1.82E-06,0.06949325
+CROCC,decline,suppressed,implausible,discordant,specific,Thyroid gland,1.89E-06,0.064684529
+MATN2,decline,suppressed,plausible,discordant,specific,multiple,1.89E-06,0.112978601
+TESC,caution,variable,plausible,detected,specific,multiple,1.90E-06,-0.082481659
+LAMTOR3,decline,variable,implausible,detected,broad,Cerebral cortex,1.92E-06,0.041638928
+MRPL21,decline,variable,implausible,detected,specific,Skin,1.97E-06,-0.0778967
+G3BP2,decline,concordant,implausible,detected,broad,Colon,2.06E-06,-0.076774613
+TAX1BP3,decline,variable,plausible,detected,specific,Skin,2.09E-06,0.102930019
+SNCG,decline,variable,implausible,detected,specific,multiple,2.19E-06,-0.101083397
+PLTP,decline,suppressed,plausible,discordant,specific,multiple,2.30E-06,0.120104481
+HIST1H1E,decline,not_in_atlas,no_data,not_in_panel,na,NA,2.30E-06,0.165925672
+DCTD,caution,concordant,no_data,detected,broad,Skin,2.38E-06,0.076562989
+PIANP,caution,variable,plausible,detected,specific,Cerebral cortex,2.44E-06,-0.131290232
+MAPK9,decline,variable,implausible,detected,specific,Cerebral cortex,2.45E-06,-0.045736388
+DNAJB14,caution,concordant,plausible,detected,broad,Skin,2.51E-06,-0.055321676
+PPP1R1A,decline,variable,no_data,discordant,specific,Pancreas,2.54E-06,0.097083087
+TUBA4A,decline,concordant,implausible,detected,broad,Skin,2.58E-06,-0.046349357
+CC2D1A,decline,concordant,implausible,detected,broad,Colon,2.58E-06,0.040847684
+LMAN1,caution,variable,plausible,detected,broad,Skin,2.68E-06,0.043798333
+CA2,decline,variable,plausible,detected,specific,Colon,2.96E-06,0.120765894
+TMX3,caution,not_in_atlas,plausible,detected,specific,multiple,3.00E-06,-0.070836595
+PSMB10,decline,variable,implausible,detected,specific,Lung,3.16E-06,0.090720312
+PPP1R2,caution,not_in_atlas,no_data,detected,specific,multiple,3.23E-06,-0.072574199
+MRPL1,decline,concordant,implausible,detected,broad,Testis,3.29E-06,-0.087110883
+GSTM2,decline,variable,implausible,detected,specific,multiple,3.36E-06,0.117614965
+MVB12B,caution,not_in_atlas,no_data,detected,specific,multiple,3.38E-06,-0.050334215
+NUDT16,decline,not_in_atlas,implausible,detected,specific,multiple,3.40E-06,0.042963019
+PRRT3,caution,variable,plausible,detected,specific,Cerebral cortex,3.42E-06,-0.093736305
+TMEM132B,caution,not_in_atlas,plausible,detected,specific,multiple,3.47E-06,-0.074474969
+NECAP2,caution,variable,plausible,detected,specific,multiple,3.50E-06,0.080642693
+HOMER1,decline,suppressed,implausible,detected,specific,Cerebral cortex,3.54E-06,-0.127592512
+PFDN2,decline,concordant,implausible,detected,broad,Skin,3.71E-06,-0.027262152
+PTK2B,decline,variable,plausible,detected,specific,Skin,3.74E-06,-0.076420541
+USP10,decline,concordant,implausible,detected,broad,Skin,3.80E-06,-0.03860528
+GNS,decline,variable,no_data,detected,specific,Skin,3.94E-06,0.048057033
+RWDD1,decline,concordant,implausible,detected,broad,multiple,3.96E-06,0.034412155
+CRABP1,decline,variable,implausible,discordant,specific,Breast,4.26E-06,0.286748198
+NTNG2,decline,variable,plausible,discordant,specific,Lymph node,4.26E-06,-0.078807855
+SAP18,decline,concordant,implausible,detected,broad,Cerebral cortex,4.27E-06,0.04330382
+STMN1,decline,variable,implausible,detected,specific,Skin,4.58E-06,-0.057930657
+HYPK,decline,not_in_atlas,implausible,detected_1platform,specific,multiple,4.63E-06,-0.034930272
+MSRA,decline,variable,implausible,detected,specific,Testis,4.73E-06,0.053495494
+ATP5PF,decline,concordant,implausible,detected,broad,Skin,4.78E-06,-0.078587257
+UBASH3B,decline,concordant,implausible,detected,specific,multiple,4.90E-06,-0.060395889
+CXCL14,caution,not_in_atlas,plausible,detected,specific,multiple,5.09E-06,0.135130629
+SYT11,decline,variable,plausible,discordant,specific,Colon,5.26E-06,0.037864391
+NFKB1,decline,variable,implausible,detected,specific,Skin,5.29E-06,0.053965532
+APBB1IP,caution,variable,plausible,discordant,specific,multiple,5.40E-06,0.091201645
+VPS26A,decline,variable,implausible,detected,broad,multiple,5.49E-06,0.041201176
+GAP43,caution,variable,plausible,detected,specific,Cerebral cortex,5.84E-06,-0.09984287
+BNIP3L,caution,concordant,plausible,detected,broad,Skin,6.03E-06,-0.063980312
+MGAT1,decline,variable,plausible,detected,specific,Liver,6.18E-06,0.132285483
+CHKB,caution,concordant,no_data,detected,broad,Pancreas,6.45E-06,0.049194305
+CRLF3,decline,variable,implausible,detected,specific,Testis,6.70E-06,0.053442332
+GSN,decline,variable,plausible,detected,specific,Skin,6.97E-06,0.131649587
+C1S,decline,suppressed,plausible,discordant,specific,Skin,7.57E-06,0.107600785
+TGFB2,caution,not_in_atlas,plausible,discordant,specific,multiple,7.58E-06,0.099034298
+SLC39A10,caution,variable,plausible,detected,specific,Cerebral cortex,7.58E-06,-0.089610277
+CHMP2A,decline,variable,implausible,detected,broad,Skin,7.60E-06,-0.040129226
+GFER,caution,concordant,plausible,detected,broad,Skin,7.72E-06,-0.067784302
+C1R,caution,not_in_atlas,no_data,detected,specific,multiple,8.35E-06,0.117344113
+EGLN1,decline,concordant,implausible,detected,broad,Skin,8.43E-06,0.040128148
+SND1,decline,variable,implausible,detected,broad,multiple,8.79E-06,0.030008113
+PLEKHO2,decline,variable,no_data,detected,specific,Lung,8.93E-06,0.075962395
+RAB6B,decline,not_in_atlas,implausible,detected,specific,multiple,9.14E-06,0.045817744
+MEGF9,caution,concordant,plausible,detected,broad,Skin,9.23E-06,0.055858186
+SYT5,decline,suppressed,plausible,detected,specific,Cerebral cortex,9.66E-06,0.090816328
+CRB2,decline,variable,plausible,detected,specific,Testis,9.70E-06,0.076391903
+DLG4,caution,variable,plausible,detected,specific,Cerebral cortex,9.81E-06,-0.10304902
+PFN2,decline,variable,implausible,detected,specific,Cerebral cortex,9.81E-06,-0.033132214
+HAPLN4,decline,variable,plausible,detected,specific,Colon,9.83E-06,-0.137726424
+ATL3,caution,not_in_atlas,plausible,detected,specific,multiple,1.01E-05,0.064599376
+PNP,decline,variable,implausible,discordant,specific,Skin,1.02E-05,0.077595698
+CRELD1,caution,not_in_atlas,plausible,detected,specific,multiple,1.02E-05,-0.066727543
+LCP1,decline,variable,implausible,discordant,specific,Spleen,1.03E-05,0.116320436
+GRIA2,caution,variable,plausible,detected,specific,Cerebral cortex,1.10E-05,-0.11464492
+RBM22,decline,concordant,implausible,detected,broad,Skin,1.10E-05,0.039747166
+NUDCD3,caution,concordant,no_data,detected,broad,Testis,1.10E-05,-0.06350743
+ARPP21,decline,variable,implausible,detected,specific,Cerebral cortex,1.11E-05,-0.095083255
+PPP1CB,decline,variable,implausible,detected,specific,Skin,1.19E-05,-0.032194629
+PSAP,caution,concordant,plausible,detected,broad,Skin,1.20E-05,0.081382999
+CUL4B,decline,variable,implausible,detected,specific,Skin,1.22E-05,0.031381901
+CDC42BPB,decline,concordant,plausible,detected,specific,Skin,1.25E-05,-0.031423745
+CPLX2,caution,variable,implausible,detected,specific,Cerebral cortex,1.26E-05,-0.112117722
+MOB4,decline,variable,implausible,discordant,broad,multiple,1.29E-05,-0.033065355
+GSTK1,caution,concordant,no_data,detected,broad,Skin,1.32E-05,-0.052808527
+TMEM9,caution,not_in_atlas,plausible,detected,specific,multiple,1.33E-05,0.053090733
+USP12,caution,not_in_atlas,plausible,detected,specific,multiple,1.59E-05,-0.047145216
+PCBD1,decline,variable,implausible,detected,specific,Liver,1.69E-05,0.128387625
+NECTIN2,decline,variable,plausible,detected,specific,Testis,1.71E-05,0.053021705
+LMNA,decline,concordant,implausible,detected,broad,Skin,1.75E-05,0.115822206
+CISD1,caution,variable,plausible,detected,specific,multiple,1.76E-05,-0.080144014
+CARTPT,decline,variable,plausible,discordant,specific,Adrenal gland,1.77E-05,0.224028093
+NT5DC3,caution,not_in_atlas,no_data,detected,specific,multiple,1.78E-05,-0.111601913
+ERO1A,caution,variable,plausible,detected,specific,Cerebral cortex,1.79E-05,-0.058867647
+CAP1,decline,variable,plausible,detected,specific,Spleen,1.80E-05,0.031143152
+COQ9,decline,variable,implausible,detected,broad,Testis,1.86E-05,-0.063802663
+ARF1,decline,not_in_atlas,implausible,not_in_panel,na,NA,1.86E-05,-0.044809479
+CAMK1,decline,variable,implausible,detected,specific,Cerebral cortex,1.87E-05,-0.041126261
+EML2,decline,concordant,implausible,detected,broad,Colon,1.88E-05,0.067139732
+SCG5,caution,variable,plausible,detected,specific,multiple,1.90E-05,0.103707751
+SOD3,decline,variable,plausible,discordant,specific,Skin,1.95E-05,0.116457346
+MDH2,decline,concordant,implausible,detected,broad,Skin,1.97E-05,-0.085675988
+CBL,decline,variable,plausible,detected,specific,Testis,2.00E-05,-0.032765875
+PCDH17,caution,not_in_atlas,plausible,discordant,specific,multiple,2.00E-05,0.054229365
+CPTP,decline,variable,plausible,detected,specific,Testis,2.05E-05,-0.048202176
+TSC22D3,decline,variable,implausible,detected,specific,Skin,2.07E-05,0.057802757
+ATP2B2,caution,variable,plausible,detected,specific,Cerebral cortex,2.08E-05,-0.093733528
+UBQLN2,decline,concordant,implausible,detected,broad,Cerebral cortex,2.08E-05,-0.035925787
+CHL1,caution,variable,plausible,detected,specific,Cerebral cortex,2.09E-05,-0.055010076
+PTPRK,caution,not_in_atlas,plausible,detected,specific,multiple,2.12E-05,0.046903722
+DLST,decline,concordant,implausible,detected,broad,Testis,2.14E-05,-0.073467287
+ENTPD1,decline,variable,plausible,detected,specific,Skin,2.17E-05,0.076667304
+CHCHD10,decline,variable,implausible,discordant,specific,multiple,2.17E-05,-0.122236313
+FKBP5,decline,concordant,implausible,detected,broad,Skin,2.17E-05,0.099157146
+CSMD2,caution,not_in_atlas,plausible,discordant,specific,multiple,2.27E-05,-0.050341329
+TNC,decline,suppressed,plausible,discordant,specific,multiple,2.29E-05,0.219219978
+KCTD12,caution,not_in_atlas,plausible,detected,specific,multiple,2.33E-05,0.054175676
+DAP,caution,not_in_atlas,no_data,detected,specific,multiple,2.34E-05,0.064534114
+RTN4RL2,caution,not_in_atlas,plausible,detected,specific,multiple,2.41E-05,-0.067391481
+PTPRS,caution,not_in_atlas,plausible,detected,specific,multiple,2.43E-05,-0.048423674
+CXADR,decline,variable,plausible,detected,specific,Skin,2.45E-05,-0.074602207
+RNH1,decline,variable,implausible,detected,specific,Skin,2.48E-05,0.069232781
+HMGB3,decline,suppressed,implausible,discordant,specific,Testis,2.60E-05,-0.070176237
+CSPG5,decline,suppressed,plausible,detected,specific,Cerebral cortex,2.64E-05,-0.087867304
+THSD7A,decline,suppressed,plausible,detected,specific,Colon,2.72E-05,0.072574275
+KCTD6,decline,not_in_atlas,implausible,discordant,specific,multiple,2.82E-05,-0.056983561
+FERMT3,caution,not_in_atlas,implausible,detected,specific,multiple,2.83E-05,0.080730756
+UCHL5,decline,concordant,implausible,detected,broad,Skin,2.89E-05,-0.056793569
+CTSH,decline,variable,no_data,discordant,specific,Skin,2.97E-05,0.12467154
+DSC2,decline,variable,plausible,discordant,specific,Heart muscle,3.08E-05,0.161479302
+MPI,decline,concordant,implausible,detected,specific,multiple,3.19E-05,0.041732209
+MPPED2,caution,not_in_atlas,no_data,discordant,specific,multiple,3.34E-05,-0.066106837
+ARHGEF10,decline,variable,no_data,detected,specific,Testis,3.34E-05,0.058158233
+HSPE1,decline,concordant,implausible,detected,broad,Skin,3.34E-05,-0.04455413
+PRRT2,decline,suppressed,plausible,detected,specific,Cerebral cortex,3.39E-05,-0.092813472
+JUP,decline,variable,plausible,detected,specific,Skin,3.43E-05,0.115535038
+EIF2B1,decline,variable,implausible,detected,specific,Skin,3.48E-05,-0.031794757
+NRXN1,caution,not_in_atlas,plausible,detected,specific,multiple,3.57E-05,0.06866625
+OXR1,decline,concordant,implausible,detected,broad,multiple,3.65E-05,-0.071175119
+GRK2,decline,concordant,plausible,detected,specific,Skin,3.77E-05,-0.0616497
+NMNAT1,decline,variable,implausible,detected,specific,Skin,4.06E-05,0.049373442
+DOC2B,caution,not_in_atlas,plausible,detected_1platform,specific,multiple,4.12E-05,-0.070404346
+GLB1,decline,variable,implausible,detected,broad,multiple,4.20E-05,0.048057565
+TMEM106B,decline,suppressed,plausible,detected,specific,multiple,4.25E-05,0.24513573
+RACK1,caution,not_in_atlas,plausible,detected,specific,multiple,4.27E-05,-0.029709594
+HSPA1A,caution,concordant,plausible,detected,broad,Skin,4.34E-05,0.065511712
+FABP3,decline,suppressed,implausible,discordant,specific,Heart muscle,4.40E-05,-0.069921036
+RARRES2,caution,not_in_atlas,plausible,detected,specific,multiple,4.44E-05,0.111583221
+NTM,decline,suppressed,plausible,detected,specific,Cerebral cortex,4.50E-05,-0.052859389
+PPM1A,decline,concordant,implausible,detected,specific,Cerebral cortex,4.53E-05,-0.023686471
+PCDH1,decline,variable,plausible,detected,specific,Colon,4.57E-05,-0.075900726
+SUOX,decline,variable,implausible,detected,specific,Liver,4.62E-05,-0.049936499
+C3,decline,suppressed,plausible,discordant,specific,Skin,4.71E-05,0.146612047
+PCBD2,caution,not_in_atlas,no_data,detected,specific,multiple,4.79E-05,0.061836687
+AKT1S1,decline,concordant,implausible,detected,specific,Skin,4.85E-05,-0.053431154
+ARHGAP26,decline,variable,implausible,detected,specific,Testis,4.90E-05,-0.064217656
+UNC93B1,decline,concordant,plausible,detected,specific,Skin,4.95E-05,0.081910521
+ERLEC1,decline,concordant,implausible,detected,specific,multiple,4.97E-05,-0.042466274
+ACAN,decline,suppressed,plausible,discordant,specific,multiple,4.97E-05,0.105135109
+CNTNAP2,decline,suppressed,plausible,detected,specific,Cerebral cortex,5.05E-05,-0.05302706
+CCDC43,caution,concordant,no_data,detected,broad,Skin,5.06E-05,-0.030366898
+NOTCH2,decline,variable,plausible,detected,specific,Skin,5.08E-05,0.057080122
+SNX12,decline,variable,implausible,detected,specific,Testis,5.18E-05,0.023407937
+ABL2,decline,not_in_atlas,implausible,detected,specific,multiple,5.33E-05,-0.033740202
+EIF4A1,caution,not_in_atlas,plausible,detected,specific,multiple,5.55E-05,0.046027389
+EIF5A,decline,variable,implausible,detected,specific,Pancreas,5.75E-05,-0.019164989
+TMPRSS5,caution,not_in_atlas,plausible,discordant,specific,multiple,5.76E-05,0.096465413
+CTSA,caution,variable,no_data,detected,broad,Skin,5.86E-05,0.05543041
+AP2B1,caution,variable,plausible,detected,specific,Cerebral cortex,5.99E-05,-0.060822471
+IGSF21,caution,not_in_atlas,plausible,detected,specific,multiple,6.00E-05,-0.069641341
+AFAP1L2,decline,variable,implausible,detected,specific,Cerebral cortex,6.01E-05,-0.047396606
+SPRY2,accept,concordant,implausible,detected,specific,Cerebral cortex,6.07E-05,-0.063428154
+EIF4B,decline,variable,no_data,detected,specific,Skin,6.20E-05,-0.042439899
+HP,decline,suppressed,plausible,discordant,specific,Liver,6.31E-05,0.297273206
+FSCN1,caution,variable,implausible,detected,specific,Cerebral cortex,6.31E-05,-0.052394107
+YWHAG,decline,concordant,implausible,detected,broad,Cerebral cortex,6.31E-05,-0.046182634
+PML,decline,concordant,implausible,detected,broad,Skin,6.44E-05,0.050194899
+VSNL1,caution,not_in_atlas,no_data,detected,specific,multiple,6.45E-05,-0.057408452
+PRDX2,decline,concordant,implausible,detected,broad,multiple,6.68E-05,0.028718802
+KCTD2,caution,not_in_atlas,no_data,discordant,specific,multiple,7.12E-05,0.049110492
+PDGFRB,decline,variable,plausible,detected,specific,Skin,7.21E-05,0.056922866
+TUBA1B,decline,concordant,implausible,detected,broad,Skin,7.37E-05,-0.049675648
+XPO5,decline,variable,implausible,detected,specific,Testis,7.41E-05,-0.03664957
+PGK1,decline,concordant,implausible,detected,broad,Testis,7.72E-05,0.029001681
+CLSTN2,decline,suppressed,plausible,discordant,specific,Testis,8.00E-05,0.057158084
+CLINT1,decline,concordant,implausible,detected,broad,Skin,8.16E-05,-0.033484484
+STX1B,decline,suppressed,plausible,detected,specific,Cerebral cortex,8.21E-05,-0.082980096
+GLS,decline,variable,implausible,detected,specific,Testis,8.41E-05,-0.079012201
+CEND1,caution,variable,plausible,detected,specific,Cerebral cortex,8.62E-05,-0.084006344
+LAMP2,caution,concordant,plausible,detected,broad,Skin,8.66E-05,0.106923476
+VAT1,decline,not_in_atlas,implausible,detected,specific,multiple,8.74E-05,0.085363268
+BASP1,decline,variable,plausible,detected,specific,Skin,8.88E-05,-0.08454483
+CDH12,caution,not_in_atlas,plausible,detected_1platform,specific,multiple,9.29E-05,-0.06140686
+NUP98,decline,not_in_atlas,implausible,detected,specific,multiple,9.47E-05,0.027895282
+NPDC1,decline,concordant,plausible,discordant,specific,Colon,9.50E-05,0.073903199
+C4BPA,decline,suppressed,plausible,discordant,specific,Lung,9.52E-05,0.172852904
+TFAM,decline,concordant,implausible,detected,broad,Skin,9.87E-05,-0.055163137
+MAP2K1,decline,variable,implausible,detected,specific,Skin,0.000100551,0.040808439
+TFG,decline,variable,implausible,detected,specific,Cerebral cortex,0.000102386,-0.02014493
+PTPN11,decline,concordant,implausible,detected,broad,Cerebral cortex,0.000104391,-0.024424136
+KIAA0319L,decline,variable,plausible,detected,specific,Pancreas,0.000104832,-0.041351688
+SELENOP,caution,concordant,plausible,detected,broad,Testis,0.000108134,0.084941752
+HP1BP3,decline,concordant,implausible,detected,broad,multiple,0.000110039,0.069971673
+CALB2,caution,variable,implausible,detected,specific,Cerebral cortex,0.000111796,0.116214354
+TMEM178A,caution,not_in_atlas,plausible,detected_1platform,specific,multiple,0.000114904,-0.053383269
+CUTC,decline,variable,implausible,detected,specific,Testis,0.000118595,0.047686207
+KIF3C,decline,not_in_atlas,implausible,detected,specific,multiple,0.00011933,-0.044145006
+CALCOCO2,decline,concordant,implausible,detected,specific,Skin,0.000120632,0.060858858
+FLII,caution,concordant,implausible,detected,broad,Colon,0.000121475,-0.022234973
+CHRD,decline,suppressed,plausible,discordant,specific,Testis,0.000121888,0.075285451
+PSMB2,decline,concordant,implausible,detected,broad,Colon,0.000122194,0.034745672
+IDE,decline,variable,plausible,detected,specific,Stomach,0.000125486,-0.02542754
+PIP4K2B,caution,not_in_atlas,plausible,detected_1platform,specific,multiple,0.000130375,-0.028483862
+GSTM3,decline,suppressed,implausible,detected,specific,Testis,0.00013043,0.131611282
+AP1B1,decline,concordant,implausible,detected,specific,Skin,0.000131103,-0.040679288
+SYNJ2BP,decline,variable,implausible,detected,specific,Testis,0.000135753,-0.036274655
+CPLX3,caution,not_in_atlas,plausible,detected_1platform,specific,multiple,0.0001397,-0.101074194
+CFH,decline,suppressed,plausible,discordant,specific,Testis,0.000140763,0.111083492
+XRCC6,decline,concordant,implausible,detected,broad,Skin,0.000143148,0.037865317
+LRIG1,caution,variable,plausible,detected,specific,Cerebral cortex,0.000143349,0.11140877
+PVR,decline,variable,plausible,detected,specific,Heart muscle,0.000145472,-0.059570874
+FTL,decline,variable,implausible,detected,specific,Skin,0.000146879,0.161048106
+RTN4RL1,caution,not_in_atlas,plausible,detected_1platform,specific,multiple,0.000148572,-0.059214825
+AKAP5,caution,variable,plausible,detected,specific,Cerebral cortex,0.00014984,-0.095873311
+TWF2,caution,not_in_atlas,implausible,detected,specific,multiple,0.00015836,-0.034477463
+CNPY4,caution,not_in_atlas,plausible,detected,specific,multiple,0.000158846,0.055999908
+RAP1GAP,decline,variable,implausible,detected,specific,multiple,0.00016127,-0.046588673
+LGALS9,caution,concordant,plausible,detected,broad,Colon,0.00016158,0.081276201
+ARHGAP1,decline,concordant,implausible,detected,specific,Skin,0.00016541,0.045515846
+CPVL,decline,variable,no_data,discordant,specific,Skin,0.000168353,0.141747067
+BANF1,decline,concordant,implausible,detected,broad,Skin,0.000169489,0.113883974
+SORL1,caution,not_in_atlas,plausible,detected,specific,multiple,0.000169611,-0.03686148
+FLNC,decline,variable,implausible,discordant,specific,multiple,0.000175041,0.127913735
+SCFD1,decline,concordant,implausible,detected,specific,Pancreas,0.000176921,-0.023775875
+CAPZB,decline,concordant,implausible,detected,broad,multiple,0.000177026,-0.015964518
+VCL,caution,variable,plausible,detected,broad,Skin,0.00017709,0.091630302
+CALM1,decline,variable,implausible,discordant,specific,Stomach,0.000181162,-0.040869311
+IGLON5,caution,variable,plausible,detected,specific,Cerebral cortex,0.000187584,-0.061294187
+ROBO2,caution,variable,plausible,detected,specific,Cerebral cortex,0.000187836,-0.049941474
+RPS4X,decline,concordant,implausible,detected,broad,Skin,0.000191234,-0.035883262
+CNNM4,caution,variable,plausible,detected,specific,multiple,0.000199944,-0.045951277
+L3HYPDH,caution,variable,no_data,detected,specific,multiple,0.000202821,0.116352246
+RAB5C,caution,concordant,plausible,detected,broad,Testis,0.00020313,-0.01834094
+TAX1BP1,decline,not_in_atlas,implausible,detected,specific,multiple,0.00020313,-0.034668167
+PLS3,decline,concordant,implausible,detected,broad,Skin,0.000205341,-0.064674337
+MAPRE1,decline,variable,implausible,detected,specific,Testis,0.00020571,0.0407369
+SNAP29,decline,variable,implausible,detected,specific,Testis,0.000207275,-0.033663535
+VLDLR,caution,not_in_atlas,plausible,detected,specific,multiple,0.00021046,-0.039596142
+CNTNAP5,caution,not_in_atlas,plausible,detected_1platform,specific,multiple,0.000213091,-0.058364757
+CSNK1G2,decline,not_in_atlas,implausible,detected_1platform,specific,multiple,0.00021387,-0.045421619
+PSMB5,decline,variable,implausible,detected,specific,multiple,0.000215962,0.029596029
+PRCP,decline,variable,no_data,detected,specific,Spleen,0.000217085,0.06288399
+BID,decline,variable,implausible,discordant,specific,Spleen,0.000217799,-0.038037038
+ENAH,caution,concordant,implausible,detected,broad,Skin,0.000221559,0.041178529
+CDH9,caution,variable,plausible,detected,specific,Cerebral cortex,0.000223402,-0.0733237
+PON2,caution,concordant,no_data,detected,broad,Skin,0.000237599,0.078027658
+MIF,caution,variable,plausible,detected,specific,Cerebral cortex,0.000242259,0.036869694
+AZGP1,decline,variable,plausible,discordant,specific,Skin,0.000243774,0.130782862
+TTLL12,decline,variable,implausible,detected,specific,Skin,0.000243803,0.045451909
+KIRREL3,caution,variable,plausible,detected,specific,Cerebral cortex,0.000247849,-0.046807835
+EPS15L1,caution,concordant,plausible,detected,broad,Testis,0.000247917,-0.037909497
+NAMPT,caution,variable,plausible,detected,specific,multiple,0.000251368,0.07252636
+ELAVL2,caution,variable,no_data,detected,specific,multiple,0.000251709,-0.071873433
+INSR,caution,not_in_atlas,plausible,detected,specific,multiple,0.00026195,0.022942998
+EFHD2,caution,variable,no_data,detected,specific,multiple,0.000265942,-0.062654765
+ATG7,decline,variable,implausible,detected,specific,Testis,0.000267128,0.027723346
+MT3,caution,variable,no_data,detected,specific,Cerebral cortex,0.000269982,-0.085624354
+TMEM25,decline,concordant,plausible,detected,specific,Skin,0.000270182,-0.074288925
+VSTM2A,caution,not_in_atlas,plausible,detected_1platform,specific,multiple,0.00027757,0.065871428
+FRRS1L,caution,variable,plausible,detected,specific,Cerebral cortex,0.000279812,-0.056361813
+LGALS1,caution,variable,plausible,detected,specific,Cerebral cortex,0.000284446,0.051970838
+FNTA,caution,concordant,no_data,detected,broad,Skin,0.000284974,0.056330153
+LMAN2,decline,variable,plausible,detected,specific,Testis,0.00028823,-0.027072275
+BOLA1,decline,concordant,implausible,detected,broad,multiple,0.000295647,-0.048199479
+DNAJB2,decline,variable,implausible,detected,broad,Skin,0.000297211,0.035285164
+GRIA4,caution,not_in_atlas,plausible,detected,specific,multiple,0.000301077,-0.070729258
+S100A16,decline,variable,implausible,detected,specific,Skin,0.000301118,0.059427059
+FTO,decline,concordant,implausible,detected,broad,Colon,0.000301689,0.038925338
+LMNB1,decline,concordant,implausible,detected,broad,Skin,0.000304679,0.052312196
+COMT,decline,variable,plausible,detected,specific,Skin,0.000305284,0.05836179
+ECM1,decline,suppressed,plausible,detected,specific,Skin,0.000305898,-0.050558566
+SLC12A2,decline,variable,plausible,detected,specific,Colon,0.000310546,-0.055432318
+UBE2N,decline,variable,implausible,detected,specific,Testis,0.000314275,-0.022209747
+SHANK3,caution,variable,no_data,detected,specific,Cerebellum,0.00031844,-0.08693517
+CAB39L,caution,concordant,no_data,detected,broad,Cerebral cortex,0.000320094,0.058374179
+CYB5A,decline,suppressed,plausible,discordant,specific,Testis,0.00032415,0.038351925
+UBE2D2,decline,variable,no_data,detected,specific,Testis,0.000324471,-0.037504762
+ALDH5A1,decline,concordant,implausible,detected,specific,Testis,0.000333359,-0.053329325
+OTULIN,decline,not_in_atlas,implausible,detected,specific,multiple,0.000335324,0.044804014
+UFM1,decline,concordant,implausible,detected,broad,Colon,0.000353986,0.025839318
+EPS8L2,decline,variable,implausible,detected,specific,Skin,0.000358322,0.060083593
+NID2,decline,variable,plausible,detected,specific,Colon,0.000358342,0.060626786
+RANBP1,decline,variable,no_data,discordant,specific,Testis,0.000360486,-0.030470291
+LMAN2L,caution,concordant,plausible,detected,broad,Skin,0.000362965,0.037294598
+PTP4A1,decline,suppressed,plausible,discordant,specific,Stomach,0.000380192,-0.04999944
+PDXP,caution,variable,plausible,detected,specific,Cerebral cortex,0.000382965,-0.041332189
+CRIP2,caution,variable,no_data,detected,specific,multiple,0.00038448,-0.056161817
+SNRPD3,decline,concordant,implausible,detected,broad,Skin,0.000387762,0.029987389
+SCO1,decline,concordant,plausible,detected,specific,Testis,0.000392138,-0.0606651
+RLBP1,decline,suppressed,implausible,discordant,specific,Retina,0.000398442,0.093534389
+ATP6V1F,decline,concordant,implausible,detected,specific,Testis,0.00040489,-0.046886177
+CANX,caution,concordant,plausible,detected,broad,Skin,0.000419159,0.026479038
+SNRPF,decline,not_in_atlas,implausible,detected,specific,multiple,0.000429012,0.034647595
+MGRN1,caution,concordant,plausible,detected,broad,Colon,0.000435539,-0.032531328
+NAPA,caution,concordant,plausible,detected,broad,Skin,0.000437489,-0.034918084
+MDGA2,decline,not_in_atlas,plausible,not_in_panel,na,NA,0.000439869,-0.047259856
+COG8,decline,variable,implausible,detected,specific,Testis,0.000440092,-0.027620124
+RAB32,decline,variable,implausible,detected,specific,Skin,0.000440092,0.064280245
+PTPRJ,caution,variable,plausible,discordant,specific,multiple,0.000440463,-0.028715809
+CPD,decline,variable,plausible,detected,specific,Stomach,0.000443658,-0.037448007
+RNASET2,caution,concordant,plausible,detected,broad,Skin,0.000450707,0.080289536
+SEPHS1,caution,concordant,plausible,detected,broad,Testis,0.0004524,0.024601885
+TBCB,accept,concordant,implausible,detected,specific,Cerebral cortex,0.000462793,0.042704583
+TSTD1,decline,variable,implausible,detected,specific,Testis,0.000476665,-0.059995056
+PEF1,decline,not_in_atlas,implausible,detected,specific,multiple,0.000476812,-0.023264338
+AHCYL1,decline,variable,plausible,detected,specific,Pancreas,0.00047744,-0.044351315
+GSTO1,decline,suppressed,implausible,detected,specific,Liver,0.000483271,0.099840962
+CSMD1,caution,not_in_atlas,plausible,detected_1platform,specific,multiple,0.000490666,-0.044320152
+RGN,decline,suppressed,implausible,discordant,specific,Liver,0.000529777,0.103353994
+BUD31,decline,concordant,implausible,detected,specific,Skin,0.000541353,0.037047628
+MT2A,caution,not_in_atlas,no_data,detected,specific,multiple,0.000553661,0.139923251
+SEZ6L,caution,not_in_atlas,plausible,detected,specific,multiple,0.000558918,-0.059970855
+TENM2,caution,not_in_atlas,plausible,discordant,specific,multiple,0.000559391,-0.046145196
+EPDR1,caution,variable,plausible,detected,specific,multiple,0.000577591,0.096813611
+SLC1A2,decline,suppressed,plausible,detected,specific,Cerebral cortex,0.000584606,-0.09504853
+VWF,caution,variable,plausible,detected,specific,multiple,0.000589678,-0.094310518
+UBE4A,decline,variable,implausible,detected,specific,multiple,0.000591536,0.02227441
+HMGB1,caution,concordant,plausible,detected,broad,Skin,0.000593398,0.077382337
+CPM,caution,variable,plausible,discordant,specific,multiple,0.000595542,0.124301486
+SLC24A2,caution,not_in_atlas,plausible,detected,specific,multiple,0.000596139,-0.054709946
+TGOLN2,caution,concordant,plausible,detected,broad,Skin,0.000596139,0.034232557
+PTPN6,decline,variable,implausible,discordant,specific,Skin,0.000617414,0.069761868
+ADPGK,decline,variable,plausible,detected,specific,Colon,0.00062318,0.04064609
+MPZ,decline,suppressed,plausible,discordant,specific,Stomach,0.000626649,0.285476224
+ANP32A,decline,concordant,implausible,detected,broad,Skin,0.000627796,0.038139363
+RPS7,decline,concordant,implausible,detected,broad,Skin,0.000634767,-0.027612775
+GNPNAT1,decline,variable,implausible,discordant,specific,Stomach,0.000640681,0.045603214
+PRKAR1A,decline,variable,plausible,detected,specific,Colon,0.000655337,0.050138596
+NRSN2,caution,concordant,plausible,detected,broad,Cerebral cortex,0.000665776,-0.073263723
+CRTAC1,caution,variable,plausible,detected,specific,Cerebral cortex,0.000670792,0.042438274
+HSPA13,decline,concordant,implausible,detected,broad,Colon,0.000670792,-0.038404946
+FGL2,decline,variable,plausible,detected,specific,Skin,0.000681084,0.114317723
+PSMB4,decline,concordant,implausible,detected,specific,multiple,0.000684431,0.037050591
+APOC2,decline,suppressed,plausible,discordant,specific,multiple,0.000701808,-0.148847634
+GALNT17,decline,suppressed,plausible,discordant,specific,Colon,0.000706132,-0.061446308
+CDH22,caution,not_in_atlas,plausible,detected_1platform,specific,multiple,0.000713155,-0.080490123
+SEMA4A,decline,suppressed,plausible,discordant,specific,Lymph node,0.000714921,0.045262481
+STX8,caution,concordant,plausible,detected,broad,Testis,0.000722106,0.035406883
+SSBP1,decline,variable,implausible,detected,specific,Skin,0.000765269,-0.056825095
+RNASE4,caution,not_in_atlas,plausible,discordant,specific,multiple,0.000769593,0.084248026
+ARL2,decline,concordant,implausible,detected,broad,Skin,0.000772205,0.040129298
+TOM1L1,decline,not_in_atlas,implausible,detected,specific,multiple,0.000783871,-0.063668661
+PLBD2,caution,variable,no_data,detected,specific,multiple,0.000795462,0.043009857
+METAP2,decline,concordant,implausible,detected,broad,Lung,0.000797217,0.027279114
+TMEM132D,decline,suppressed,plausible,discordant,specific,Testis,0.000830682,-0.048503111
+NME7,decline,variable,implausible,detected,specific,Skin,0.000835017,0.031495835
+FN3KRP,decline,variable,no_data,detected,specific,Colon,0.0008686,0.046151375
+HERC1,decline,not_in_atlas,implausible,detected,specific,multiple,0.000883435,-0.023270142
+PPP2R5D,decline,variable,implausible,detected,specific,Cerebral cortex,0.000887831,-0.026762776
+THEM4,decline,variable,plausible,discordant,specific,Stomach,0.000887831,-0.062957721
+YWHAZ,decline,concordant,implausible,detected,broad,Skin,0.000887831,-0.036069189
+ACE,decline,suppressed,plausible,discordant,specific,Testis,0.000888987,0.067102369
+S100A13,decline,variable,plausible,detected,specific,Testis,0.000896756,0.086214362
+UBE2J1,decline,variable,plausible,detected,specific,Colon,0.000899468,-0.02858944
+LASP1,decline,variable,implausible,detected,specific,Skin,0.000917469,-0.04189192
+CDH4,caution,not_in_atlas,plausible,detected_1platform,specific,multiple,0.000927826,0.041549465
+PARM1,caution,variable,plausible,discordant,broad,Colon,0.000937471,-0.098625531
+CD14,decline,variable,plausible,detected,specific,Skin,0.000940898,0.12938662
+NDEL1,decline,variable,implausible,detected,specific,Colon,0.000946122,-0.040275231
+NUDC,decline,variable,implausible,detected,broad,Testis,0.000951343,0.026170716
+APOA4,decline,variable,plausible,discordant,specific,Liver,0.000981329,-0.191015994
+U2AF2,decline,concordant,implausible,detected,broad,Testis,0.000997877,0.026652863
+TBCA,decline,concordant,implausible,detected,broad,Skin,0.001003729,0.023767692
+SNX15,decline,concordant,implausible,detected,broad,Skin,0.001022164,0.026032717
+NFIA,decline,concordant,implausible,detected,broad,Skin,0.001025019,0.059865581
+FCGRT,caution,not_in_atlas,plausible,detected,specific,multiple,0.001064536,0.088172702
+KIF1C,decline,variable,implausible,detected,specific,Colon,0.001075075,0.053656035
+UBE2K,decline,concordant,implausible,detected,broad,Cerebral cortex,0.001076416,-0.022616064
+PKN2,caution,variable,implausible,detected,broad,Skin,0.001088606,0.040764125
+CCK,caution,variable,plausible,discordant,specific,Cerebral cortex,0.001091195,0.082020901
+SLC6A1,decline,variable,plausible,detected,specific,Testis,0.001092323,0.078143608
+SERPINB9,decline,not_in_atlas,implausible,detected,specific,multiple,0.001104842,-0.086902952
+CADPS,caution,variable,implausible,detected,specific,multiple,0.001137962,-0.056510295
+SEMA4D,caution,concordant,plausible,detected,broad,Skin,0.001143277,-0.041397931
+PLAUR,caution,not_in_atlas,plausible,detected,specific,multiple,0.001154603,0.055888006
+NCL,decline,concordant,implausible,detected,broad,Skin,0.001162297,0.036101554
+TP53I11,caution,not_in_atlas,plausible,detected,specific,multiple,0.001173091,-0.113191982
+SUMO2,decline,concordant,implausible,detected,broad,Skin,0.001173252,0.029595425
+FSTL1,caution,not_in_atlas,plausible,detected,specific,multiple,0.001217281,0.070380102
+FBN1,decline,suppressed,plausible,discordant,specific,Skin,0.001222494,0.2446771
+POM121C,decline,variable,plausible,detected,specific,Skin,0.001295007,-0.061656973
+NUDT21,decline,not_in_atlas,implausible,detected,specific,multiple,0.001336765,0.027316366
+ACAA1,decline,variable,no_data,detected,specific,Liver,0.001358804,0.033003971
+MESD,decline,concordant,implausible,detected,broad,Skin,0.001360417,0.024190418
+PHB2,caution,concordant,plausible,detected,broad,Skin,0.001360417,-0.047906281
+LRP8,decline,suppressed,plausible,discordant,specific,Testis,0.001365159,-0.050750773
+ITIH4,decline,suppressed,plausible,discordant,specific,multiple,0.001365794,0.138441532
+NEFH,caution,variable,implausible,detected,specific,Cerebral cortex,0.001375191,0.145196572
+HSP90B1,decline,concordant,implausible,detected,broad,Skin,0.001381541,-0.035111553
+CRLF1,decline,suppressed,plausible,discordant,specific,multiple,0.00139143,0.099272624
+RPRD1B,decline,concordant,implausible,detected,broad,Skin,0.001410148,0.02891851
+CD2AP,decline,variable,implausible,detected,specific,Colon,0.001413359,0.039072247
+TXNL1,decline,concordant,implausible,detected,broad,Testis,0.001423056,0.019699596
+NETO2,caution,not_in_atlas,plausible,detected_1platform,specific,multiple,0.001440267,-0.044521322
+HOPX,decline,variable,implausible,detected,specific,Skin,0.001451313,-0.081122389
+PTPMT1,decline,concordant,implausible,detected,broad,Testis,0.001503026,-0.048692189
+STAMBPL1,caution,not_in_atlas,no_data,detected,specific,multiple,0.001514448,-0.036853233
+CAPZA1,decline,concordant,implausible,detected,broad,Skin,0.001545107,-0.017224332
+NEO1,caution,not_in_atlas,plausible,detected,specific,multiple,0.001597593,0.024661429
+STOM,accept,concordant,plausible,detected,specific,Cerebral cortex,0.001610114,0.067917113
+NLGN3,decline,suppressed,plausible,detected,specific,Cerebral cortex,0.00163963,-0.041458741
+RNASE6,decline,variable,plausible,discordant,specific,Lung,0.001657369,0.108088097
+NUDT16L1,decline,concordant,implausible,discordant,broad,Skin,0.00167022,0.030743672
+YY1,decline,concordant,implausible,detected,broad,Testis,0.0016744,0.032385024
+PTS,caution,not_in_atlas,no_data,detected,specific,multiple,0.001687371,-0.062298677
+FBLN5,decline,suppressed,plausible,discordant,specific,Skin,0.001689374,0.129543883
+DIAPH1,decline,variable,plausible,detected,specific,Testis,0.001695419,0.033320022
+LTF,decline,variable,plausible,discordant,specific,Spleen,0.001700969,0.144826613
+FGF12,decline,not_in_atlas,implausible,detected,specific,multiple,0.001706092,-0.042665482
+EDF1,decline,concordant,implausible,detected,broad,Skin,0.00170986,0.03834081
+HPCAL1,caution,variable,no_data,detected,specific,multiple,0.001713008,-0.070872244
+FLRT2,caution,not_in_atlas,plausible,detected,specific,multiple,0.001778626,-0.053506906
+ACAP2,caution,concordant,plausible,detected,broad,Skin,0.001782886,-0.020634095
+RNF130,caution,concordant,plausible,discordant,broad,Skin,0.00178665,0.050680437
+NXPH2,decline,suppressed,plausible,detected,specific,Testis,0.001787069,0.060995776
+QDPR,decline,suppressed,no_data,detected,specific,multiple,0.00179145,0.088730546
+LANCL1,decline,variable,plausible,detected,specific,Testis,0.001791827,0.031043652
+C11orf68,caution,not_in_atlas,no_data,detected,specific,multiple,0.001792544,-0.023599112
+PODXL2,caution,concordant,plausible,detected,broad,Cerebral cortex,0.001794101,-0.034666171
+DPY30,decline,variable,implausible,detected,specific,Skin,0.0018743,0.025450992
+IL16,decline,variable,plausible,discordant,specific,Spleen,0.001881831,0.052627019
+SNRPA,decline,concordant,implausible,detected,broad,Skin,0.001950313,0.027261043
+NT5E,caution,concordant,plausible,detected,broad,Colon,0.001993137,-0.052521971
+LAP3,decline,variable,implausible,detected,specific,Testis,0.00200159,0.084854452
+NRGN,caution,variable,no_data,detected,specific,multiple,0.002005089,-0.078805985
+PDCD5,decline,variable,no_data,detected,specific,Skin,0.002013991,-0.024378294
+GOLM1,decline,variable,plausible,detected,specific,Testis,0.002014645,0.042098376
+CACNB3,decline,not_in_atlas,implausible,detected,specific,multiple,0.002085172,-0.044675438
+AGT,decline,suppressed,plausible,discordant,specific,Kidney,0.002110073,0.087248071
+SIRPA,caution,variable,plausible,detected,specific,Cerebral cortex,0.002143434,-0.09667676
+SPINT2,caution,concordant,plausible,detected,broad,Skin,0.002187628,0.048546298
+STAB1,caution,concordant,plausible,detected,broad,Skin,0.002235064,0.069014352
+AAMDC,decline,variable,implausible,discordant,specific,multiple,0.002257769,0.078759515
+ENO2,decline,suppressed,plausible,detected,specific,Cerebral cortex,0.00227251,0.070143289
+PSMB6,decline,concordant,implausible,detected,broad,Skin,0.002280824,0.026478477
+JAM2,caution,not_in_atlas,plausible,detected,specific,multiple,0.002319131,-0.043437469
+RAB14,decline,concordant,implausible,detected,broad,Colon,0.002321199,-0.028343857
+SSU72,decline,concordant,implausible,detected,broad,Skin,0.002375369,0.026219773
+CES1,decline,variable,implausible,discordant,specific,Skin,0.002391617,0.160196266
+NUDT5,decline,suppressed,implausible,discordant,specific,multiple,0.002402003,0.04927299
+EFEMP1,decline,suppressed,plausible,discordant,specific,Skin,0.002419992,0.083106373
+CYB5R3,decline,variable,implausible,detected,specific,multiple,0.002519362,0.037972574
+KPNA5,decline,variable,implausible,discordant,specific,Skin,0.002541137,0.031000163
+LAMB2,decline,variable,plausible,detected,specific,Skin,0.002568179,0.072860097
+ART3,decline,variable,plausible,discordant,specific,Testis,0.00260748,0.066497168
+CXCL12,decline,suppressed,plausible,discordant,specific,Testis,0.002650167,0.135101388
+H6PD,decline,concordant,implausible,detected,broad,Skin,0.002760098,0.05718502
+C9,caution,not_in_atlas,plausible,detected,specific,multiple,0.00277987,0.117029782
+BCL10,decline,variable,implausible,detected,specific,Skin,0.002796666,0.051801992
+PCOLCE,decline,variable,plausible,detected,specific,Stomach,0.002846376,0.075942182
+FBLN2,decline,suppressed,plausible,detected,specific,Skin,0.002852274,0.087273743
+FLNA,decline,variable,implausible,detected,specific,Skin,0.002856333,0.129290875
+HAGH,decline,concordant,implausible,detected,specific,Testis,0.002856333,-0.026518741
+FOLR2,caution,not_in_atlas,plausible,detected,specific,multiple,0.002856659,0.097435401
+GUK1,decline,concordant,implausible,detected,broad,Skin,0.002856659,-0.021135587
+HSPA2,decline,suppressed,implausible,discordant,specific,Testis,0.002866298,0.116058301
+EPHB3,decline,variable,plausible,detected,specific,Skin,0.002941453,-0.029330917
+ISLR2,caution,not_in_atlas,plausible,detected_1platform,specific,multiple,0.002962294,0.044750235
+UNC119B,decline,variable,implausible,detected,specific,Colon,0.002964006,0.030587932
+PSMD6,caution,not_in_atlas,no_data,detected,specific,multiple,0.003077806,0.018326503
+PEPD,caution,variable,no_data,detected,specific,multiple,0.003164707,0.048190116
+MAGI2,decline,variable,plausible,detected,specific,Colon,0.003211828,-0.031600536
+GPC1,caution,not_in_atlas,plausible,detected,specific,multiple,0.003292274,0.038546345
+COLEC12,decline,suppressed,plausible,detected,specific,Cerebral cortex,0.0032975,0.070532299
+B2M,caution,concordant,plausible,detected,broad,Spleen,0.003297999,0.093369261
+RPA2,decline,concordant,implausible,detected,broad,Skin,0.003314019,0.027184353
+PRPF6,decline,variable,implausible,detected,broad,Skin,0.003384707,0.025250488
+BTN3A3,caution,variable,plausible,detected,broad,Colon,0.003393525,0.069435968
+CDC42EP4,decline,concordant,implausible,detected,broad,Skin,0.003427212,0.082342225
+GTPBP10,decline,variable,implausible,discordant,specific,Skin,0.003431968,-0.061130967
+MAPK10,decline,suppressed,implausible,detected,specific,Cerebral cortex,0.003510484,-0.0337344
+CCDC50,decline,variable,implausible,detected,specific,Spleen,0.003607226,-0.038555662
+HSPA9,decline,concordant,implausible,detected,broad,Skin,0.0036802,-0.039969054
+YWHAB,decline,concordant,implausible,detected,broad,Skin,0.00369224,-0.028991428
+FKBP1A,decline,not_in_atlas,implausible,detected,specific,multiple,0.003743468,-0.036710497
+RPL11,decline,concordant,implausible,detected,broad,multiple,0.003746435,-0.020662392
+CD163,caution,variable,plausible,discordant,specific,multiple,0.003902399,0.151672686
+CHGB,decline,suppressed,plausible,detected,specific,multiple,0.003923704,0.065793817
+OPCML,caution,not_in_atlas,plausible,detected,specific,multiple,0.003935989,-0.059024631
+WNK3,decline,suppressed,implausible,discordant,specific,Testis,0.003957915,-0.036402961
+ARPC5,decline,variable,implausible,detected,specific,Testis,0.00399209,0.032826121
+AP2A2,caution,variable,plausible,detected,broad,Cerebral cortex,0.003995105,-0.042506928
+TSC2,decline,variable,implausible,detected,specific,Colon,0.004009564,-0.024026028
+VTI1A,caution,variable,plausible,detected,specific,multiple,0.004017697,0.033432773
+EHD3,decline,variable,plausible,detected,specific,Colon,0.004039676,-0.039915708
+SNAP91,caution,variable,plausible,detected,specific,Cerebral cortex,0.004091875,-0.04985498
+SLIT1,caution,not_in_atlas,plausible,detected,specific,multiple,0.00409888,0.041228889
+SLC9A3R1,decline,variable,no_data,detected,specific,Stomach,0.004113659,0.045050476
+HSPBP1,caution,variable,no_data,detected,broad,Testis,0.004156695,-0.02343715
+TPM3,decline,variable,implausible,detected,broad,Colon,0.004179488,0.030312419
+TOLLIP,decline,variable,implausible,detected,broad,Skin,0.004209457,-0.029208095
+NPM2,decline,variable,implausible,detected,specific,Cerebral cortex,0.004272724,0.062144225
+PRXL2A,decline,concordant,plausible,detected,specific,Skin,0.004278124,-0.036927309
+FABP1,decline,variable,implausible,discordant,specific,Colon,0.004284208,-0.161644419
+HK1,decline,concordant,implausible,detected,broad,Colon,0.004336987,-0.05672957
+NACA,decline,not_in_atlas,implausible,detected,specific,multiple,0.004432772,-0.023944375
+RDX,decline,variable,plausible,detected,specific,Colon,0.004454765,0.087719088
+SET,decline,concordant,implausible,detected,broad,Skin,0.004611596,0.023536818
+SCG3,caution,variable,plausible,detected,specific,Cerebral cortex,0.004615458,0.058731713
+NCAN,decline,suppressed,plausible,detected,specific,multiple,0.004622246,-0.052696655
+NEFL,decline,suppressed,implausible,detected,specific,Cerebral cortex,0.00466055,0.103059381
+CELSR2,caution,not_in_atlas,plausible,detected,specific,multiple,0.004692621,-0.024144188
+PLCXD3,decline,not_in_atlas,implausible,detected,specific,multiple,0.004699325,0.05374397
+ACAD8,decline,variable,implausible,detected,broad,Colon,0.004721846,0.050232118
+NPY,decline,variable,plausible,discordant,specific,Colon,0.004773889,0.079257895
+P4HB,caution,variable,plausible,detected,broad,multiple,0.004863075,-0.025277143
+AKR1C3,decline,variable,implausible,detected,specific,Lung,0.005018582,0.069894701
+IL6ST,decline,suppressed,plausible,discordant,specific,multiple,0.005026538,0.025670832
+MT1F,caution,not_in_atlas,no_data,detected,specific,multiple,0.005068203,0.119288965
+PAFAH1B2,decline,concordant,implausible,detected,specific,Skin,0.005246166,0.020424927
+SH3BGRL2,decline,concordant,implausible,detected,broad,Cerebral cortex,0.005303584,-0.026184689
+WBP1L,caution,not_in_atlas,plausible,detected_1platform,specific,multiple,0.005365074,-0.049982595
+CP,decline,suppressed,plausible,discordant,specific,multiple,0.005467537,0.107703459
+RABGAP1L,decline,not_in_atlas,implausible,detected,specific,multiple,0.005467537,-0.020425547
+UBL3,caution,not_in_atlas,plausible,detected_1platform,specific,multiple,0.005495992,-0.054983855
+CD74,decline,variable,plausible,detected,specific,Skin,0.005505479,0.097381351
+NT5DC1,caution,not_in_atlas,no_data,detected,specific,multiple,0.005536417,-0.043602611
+HNRNPH1,decline,concordant,implausible,detected,broad,Skin,0.00572929,0.0264381
+LAMC1,decline,variable,plausible,detected,specific,Skin,0.005765512,0.070160003
+GABBR1,caution,not_in_atlas,plausible,detected,specific,multiple,0.005775511,-0.058282938
+HYOU1,decline,variable,implausible,detected,specific,Pancreas,0.0058219,-0.036477101
+CA10,caution,variable,no_data,discordant,specific,Cerebellum,0.005848598,-0.053712215
+QSOX1,caution,not_in_atlas,plausible,detected,specific,multiple,0.005999888,0.045026044
+CCSMST1,decline,not_in_atlas,no_data,not_in_panel,na,NA,0.006073477,-0.054546719
+SNX16,decline,concordant,implausible,detected,broad,Testis,0.006084155,-0.031763972
+SHANK1,caution,not_in_atlas,implausible,detected,specific,multiple,0.006089143,-0.047197752
+ADAM23,caution,concordant,plausible,detected,broad,Skin,0.006157372,-0.042814795
+TXNL4B,decline,not_in_atlas,implausible,detected,specific,multiple,0.006193592,0.046634868
+PFDN4,decline,variable,implausible,detected,specific,Spleen,0.006211147,-0.016303371
+TYK2,caution,not_in_atlas,no_data,detected,specific,multiple,0.006225587,0.031380429
+PALM,decline,variable,plausible,detected,specific,Skin,0.006254733,-0.041929652
+IKBKG,decline,not_in_atlas,implausible,detected_1platform,specific,multiple,0.006300567,0.020001748
+ARPC3,decline,concordant,implausible,detected,specific,Testis,0.006360943,-0.024935099
+CA11,caution,not_in_atlas,plausible,detected_1platform,specific,multiple,0.006573521,-0.050946268
+PLXNB3,decline,suppressed,plausible,discordant,specific,Cerebral cortex,0.006596859,0.04096098
+TF,decline,suppressed,plausible,discordant,specific,Testis,0.006706681,-0.09844149
+GABBR2,decline,suppressed,plausible,detected,specific,Cerebral cortex,0.0067342,-0.056043692
+ACSS2,decline,variable,implausible,detected,specific,multiple,0.00677421,0.026038508
+RNF141,caution,concordant,no_data,detected,broad,Testis,0.00677421,-0.031250431
+MVP,decline,variable,implausible,detected,specific,Skin,0.006776474,-0.099482421
+TATDN1,decline,not_in_atlas,implausible,detected,specific,multiple,0.007075888,-0.023572109
+RCAN2,decline,not_in_atlas,no_data,discordant,specific,Colon,0.007206056,-0.043169923
+GPX3,decline,suppressed,plausible,discordant,specific,multiple,0.007208181,0.085203834
+TNIP1,decline,variable,implausible,detected,specific,Skin,0.007219546,-0.030340944
+YWHAQ,decline,variable,implausible,detected,specific,Colon,0.007245502,-0.024323991
+ITM2A,caution,not_in_atlas,plausible,detected,specific,multiple,0.007263938,-0.058663974
+DCUN1D5,decline,concordant,implausible,detected,broad,Cerebral cortex,0.007335894,-0.104380874
+PLXND1,decline,variable,plausible,detected,specific,Colon,0.007338366,-0.037280207
+NXPH3,caution,not_in_atlas,plausible,detected,specific,multiple,0.00737152,-0.044230783
+EPHA4,caution,variable,plausible,detected,specific,Cerebral cortex,0.007437085,-0.048735814
+TIMP3,caution,not_in_atlas,plausible,detected,specific,multiple,0.007476111,0.173259122
+SBSPON,caution,variable,plausible,discordant,specific,multiple,0.007495278,0.109833611
+COL18A1,decline,variable,plausible,detected,specific,Skin,0.007502178,0.102014827
+RBBP5,decline,not_in_atlas,implausible,detected,specific,multiple,0.007635698,0.02678545
+PKIA,caution,not_in_atlas,no_data,detected,specific,multiple,0.007648301,0.056388307
+EIF3G,decline,concordant,implausible,detected,broad,Skin,0.00770356,0.020583228
+GRIPAP1,caution,concordant,implausible,detected,broad,multiple,0.007780521,-0.03167184
+ATRN,decline,variable,plausible,discordant,specific,Colon,0.007925927,-0.021139484
+TUBB,decline,variable,implausible,detected,specific,Skin,0.007969546,-0.027732021
+RAN,decline,not_in_atlas,implausible,detected,specific,multiple,0.008033801,-0.014038528
+NKIRAS1,decline,variable,implausible,detected,specific,Colon,0.008095095,0.026393446
+FHIT,decline,variable,implausible,detected,specific,Cerebral cortex,0.008101596,-0.02790231
+HSPH1,decline,not_in_atlas,implausible,detected,specific,multiple,0.008166717,-0.036356557
+PCDH9,caution,not_in_atlas,plausible,detected,specific,multiple,0.008349537,-0.027145242
+A2M,caution,variable,plausible,detected,specific,Cerebral cortex,0.008381237,0.085457589
+CEMIP2,caution,concordant,plausible,detected,broad,multiple,0.008389371,0.029133809
+ASRGL1,decline,variable,implausible,detected,specific,Testis,0.008526526,0.044763375
+CAB39,decline,concordant,implausible,detected,broad,Testis,0.008629058,0.0184269
+SNRPE,decline,not_in_atlas,implausible,detected,specific,multiple,0.008629058,0.031493078
+UBE2M,caution,variable,no_data,detected,broad,multiple,0.008696056,-0.013695037
+FXN,decline,variable,implausible,detected,specific,Cerebral cortex,0.008714306,-0.03913161
+FAT1,accept,concordant,plausible,detected,specific,Cerebral cortex,0.008717025,0.050703651
+TJP1,caution,variable,plausible,detected,specific,multiple,0.008798354,0.038212099
+C6,decline,suppressed,plausible,detected,specific,multiple,0.008840688,0.073439853
+F2,decline,suppressed,plausible,discordant,specific,Liver,0.008874873,0.08712722
+TSTA3,decline,not_in_atlas,no_data,not_in_panel,na,NA,0.008969676,-0.025308328
+STAT5A,decline,variable,implausible,discordant,specific,Testis,0.009057387,0.054877854
+GLA,decline,variable,no_data,detected,specific,Skin,0.0090835,0.025436392
+C1QBP,caution,concordant,plausible,detected,broad,Skin,0.009121872,-0.039552758
+SOD2,decline,concordant,implausible,detected,broad,multiple,0.009170884,0.040609436
+VCPIP1,decline,not_in_atlas,implausible,detected,specific,multiple,0.009230296,-0.019828995
+EIF4EBP2,decline,concordant,implausible,detected,broad,Skin,0.00926927,-0.039710507
+TYRO3,decline,variable,plausible,discordant,specific,Skin,0.009309786,0.020620039
+FADD,decline,variable,implausible,detected,specific,Lung,0.009397811,0.037578734
+PCDH8,caution,not_in_atlas,plausible,discordant,specific,multiple,0.009467563,-0.050986347
+TSR2,decline,variable,no_data,detected,specific,Skin,0.009467563,-0.021904689
+ATE1,decline,concordant,implausible,detected,specific,multiple,0.009576248,0.021554169
+TALDO1,decline,not_in_atlas,implausible,detected,specific,multiple,0.009631869,0.072112325
+DSCAML1,caution,not_in_atlas,plausible,detected_1platform,specific,multiple,0.009665388,0.087506746
+ELK1,decline,variable,implausible,detected,specific,Stomach,0.0097187,0.04700077
+DPYSL5,decline,variable,implausible,detected,specific,Testis,0.009775527,-0.041704933
+TIGAR,decline,concordant,implausible,detected,broad,Testis,0.009801331,-0.027538771
+AFM,decline,suppressed,plausible,discordant,specific,Testis,0.009838088,-0.077069876
+PSMC3,decline,concordant,implausible,detected,broad,Skin,0.009848242,0.014509306
+EWSR1,caution,concordant,plausible,detected,broad,Testis,0.009860019,0.024409263
+ELP1,decline,concordant,implausible,detected,broad,Skin,0.009894161,-0.023265337
+HIST1H4A,decline,not_in_atlas,no_data,not_in_panel,na,NA,0.009920263,0.104724419
+SERPING1,decline,suppressed,plausible,discordant,specific,Skin,0.009983479,0.086369947
+ATP5IF1,decline,concordant,implausible,detected,broad,Testis,0.010030272,-0.051868156
+BPGM,decline,variable,no_data,discordant,specific,Spleen,0.010072655,0.045234757
+FYN,caution,variable,plausible,detected,specific,multiple,0.010103113,0.015839304
+EFNB2,caution,concordant,plausible,detected,broad,Testis,0.010151183,-0.034740172
+LRG1,decline,suppressed,plausible,discordant,specific,Colon,0.010189734,0.12143901
+MAN2B2,caution,not_in_atlas,plausible,detected,specific,multiple,0.010260208,0.045919774
+FGFR3,decline,variable,plausible,discordant,specific,Skin,0.010325458,-0.039224527
+TOR1B,decline,concordant,implausible,detected,specific,Lung,0.010443399,0.044285566
+PAPLN,caution,not_in_atlas,plausible,detected,specific,multiple,0.010575714,0.056791954
+NFASC,caution,variable,plausible,detected,specific,Cerebral cortex,0.010648601,-0.028246458
+CBR1,decline,variable,implausible,detected,broad,Skin,0.010974121,0.071347313
+CNTN5,caution,concordant,plausible,detected,broad,Cerebral cortex,0.011087521,0.037137239
+RAB3D,decline,variable,plausible,detected,specific,Stomach,0.011155329,0.052496445
+COA4,decline,concordant,implausible,detected,specific,Skin,0.011179019,-0.047665537
+HPRT1,decline,variable,implausible,detected,broad,Skin,0.011196604,-0.031754703
+SAA1,caution,not_in_atlas,plausible,detected,specific,multiple,0.011230652,0.305799662
+KBTBD11,caution,not_in_atlas,no_data,detected,specific,multiple,0.011264494,0.02102282
+NPTXR,decline,suppressed,plausible,detected,specific,Cerebral cortex,0.011264494,-0.068278657
+BORCS5,decline,concordant,implausible,detected,broad,Testis,0.011311184,0.018507622
+SELENOS,decline,variable,plausible,detected,specific,Colon,0.011492466,0.045983896
+NCK2,decline,variable,implausible,detected,specific,multiple,0.011636313,-0.028344772
+AEBP1,decline,suppressed,plausible,detected,specific,Skin,0.011645393,0.080072521
+PRSS23,caution,not_in_atlas,plausible,detected,specific,multiple,0.011938548,0.110900496
+CD46,decline,variable,plausible,detected,specific,Testis,0.011970018,0.031343791
+NID1,decline,suppressed,plausible,discordant,specific,multiple,0.012111468,0.061058496
+GMFB,caution,variable,no_data,detected,specific,Cerebral cortex,0.012170104,0.021391364
+EGFR,decline,variable,plausible,discordant,specific,Skin,0.012176133,0.040505648
+CRK,decline,variable,plausible,discordant,specific,Liver,0.012301011,0.016340867
+PPIL1,decline,not_in_atlas,implausible,detected,specific,multiple,0.012381784,0.03141424
+EIF4A2,caution,not_in_atlas,no_data,detected,specific,multiple,0.012491787,0.01989538
+GC,caution,variable,plausible,detected,specific,multiple,0.012783062,0.106746921
+PCBP3,decline,concordant,implausible,detected,specific,multiple,0.012797633,0.027805326
+VAV3,caution,not_in_atlas,no_data,detected,specific,multiple,0.012875035,0.041047213
+CADM1,caution,variable,plausible,detected,specific,multiple,0.012962827,-0.048018712
+DDR1,caution,concordant,plausible,detected,broad,Cerebral cortex,0.013163688,0.03821305
+ITGAM,decline,variable,plausible,detected,specific,Colon,0.013254543,0.035419779
+H1FX,decline,not_in_atlas,no_data,not_in_panel,na,NA,0.013548642,0.061857888
+CISD2,caution,concordant,plausible,detected,broad,Skin,0.013720681,0.019377339
+NUDT3,decline,not_in_atlas,implausible,detected,specific,multiple,0.013760228,0.019333583
+PIN1,decline,variable,implausible,detected,specific,Cerebral cortex,0.013932063,-0.034834905
+LRP11,caution,not_in_atlas,plausible,detected,specific,multiple,0.013960852,0.041719735
+ABL1,decline,variable,implausible,detected,specific,Colon,0.013966434,-0.029740591
+SYT1,decline,suppressed,plausible,detected,specific,Cerebral cortex,0.014024681,-0.069458681
+GID8,decline,concordant,implausible,detected,broad,Skin,0.014112589,-0.020831615
+ARHGAP45,decline,variable,implausible,discordant,specific,Spleen,0.014156494,0.041518575
+TMEM59L,caution,variable,plausible,discordant,specific,Cerebral cortex,0.014263426,-0.035594227
+PTPRZ1,caution,variable,plausible,detected,specific,Cerebral cortex,0.014274807,-0.022327915
+NCSTN,caution,variable,plausible,detected,specific,multiple,0.014377229,0.030116052
+COQ7,decline,variable,implausible,detected,specific,Testis,0.01449505,-0.039939112
+LPL,caution,not_in_atlas,plausible,detected,specific,multiple,0.014519745,-0.058234809
+TTC9,caution,not_in_atlas,no_data,detected,specific,multiple,0.014622658,-0.031561849
+SLITRK1,caution,variable,plausible,detected,specific,Cerebral cortex,0.014727145,-0.031091479
+COL6A3,decline,suppressed,plausible,discordant,specific,Skin,0.014780541,0.173277742
+CALY,caution,variable,plausible,detected,specific,Cerebral cortex,0.014943451,-0.041733356
+LRFN2,caution,variable,plausible,detected,specific,Cerebral cortex,0.014981665,-0.031879015
+QPCT,decline,variable,plausible,detected,specific,Colon,0.015128679,0.051829285
+RASA1,decline,variable,implausible,detected,specific,Stomach,0.015128679,-0.021553542
+HAX1,caution,variable,plausible,discordant,specific,multiple,0.015291643,-0.038963942
+PLA2G15,caution,concordant,plausible,detected,broad,Skin,0.015434029,0.041192738
+CNTN3,caution,variable,plausible,detected,specific,Cerebral cortex,0.015454419,-0.036203578
+APOB,decline,suppressed,plausible,discordant,specific,multiple,0.015533323,0.088278239
+PFN1,decline,concordant,implausible,detected,broad,Skin,0.015645817,0.028711009
+BIN3,decline,variable,implausible,detected,specific,multiple,0.015681798,0.030245397
+AJAP1,caution,not_in_atlas,plausible,detected_1platform,specific,multiple,0.015730434,-0.044035746
+PBRM1,decline,not_in_atlas,implausible,detected,specific,multiple,0.01573787,0.031635954
+CRP,decline,concordant,plausible,discordant,specific,Liver,0.015885024,0.215151644
+APOC1,decline,suppressed,plausible,discordant,specific,Skin,0.01588571,-0.104985421
+ARSB,caution,concordant,no_data,detected,broad,Heart muscle,0.01593915,-0.05126427
+FAM234B,caution,variable,plausible,detected,specific,multiple,0.016483863,-0.038928616
+LGALSL,caution,concordant,no_data,detected,broad,Liver,0.01658358,-0.034193897
+MT1E,caution,concordant,no_data,discordant,broad,Colon,0.016816693,0.148046126
+ATP6V1C2,caution,variable,no_data,discordant,specific,multiple,0.016893115,-0.046588751
+RAD23A,decline,concordant,implausible,detected,broad,multiple,0.016981651,-0.016482395
+RNF146,decline,concordant,implausible,detected,specific,Skin,0.016987649,-0.022782308
+CUTA,caution,concordant,no_data,detected,specific,multiple,0.017094108,0.019384828
+PLPBP,caution,concordant,no_data,detected,broad,Cerebral cortex,0.017110694,-0.02272527
+DFFA,decline,concordant,implausible,detected,broad,Colon,0.017217026,0.031664983
+ZCCHC17,decline,concordant,implausible,detected,broad,multiple,0.017487855,-0.037982881
+MAN1B1,caution,variable,plausible,detected,broad,Testis,0.017635736,-0.026999338
+GNAI3,decline,variable,plausible,detected,specific,Testis,0.017751117,0.021268295
+COL6A1,decline,suppressed,plausible,discordant,specific,Skin,0.017892257,0.16159648
+PRKCSH,decline,concordant,implausible,detected,broad,Testis,0.018180778,-0.016937043
+CDH18,caution,not_in_atlas,plausible,discordant,specific,multiple,0.018307313,-0.035387924
+SYNE2,decline,variable,plausible,detected,specific,Skin,0.018307313,0.033831702
+AMBP,decline,suppressed,plausible,discordant,specific,Testis,0.01832097,0.102286326
+DYNLT3,decline,variable,implausible,detected,specific,Cerebral cortex,0.018508919,-0.026519228
+COL6A2,decline,variable,plausible,detected,specific,Skin,0.018570866,0.173794976
+NEGR1,caution,not_in_atlas,plausible,detected,specific,multiple,0.018625624,-0.051220155
+FAM19A5,decline,not_in_atlas,no_data,not_in_panel,na,NA,0.018777901,-0.043279316
+MAP2K5,caution,concordant,no_data,discordant,broad,Testis,0.018911922,-0.024650528
+ASCC1,decline,variable,implausible,detected,broad,multiple,0.019561082,0.032518907
+HEBP1,decline,variable,implausible,detected,specific,Pancreas,0.019570772,0.055051067
+CNTN6,caution,not_in_atlas,plausible,detected,specific,multiple,0.019771499,-0.034401632
+ITIH3,decline,suppressed,plausible,discordant,specific,multiple,0.019891354,0.0801632
+UBL5,decline,not_in_atlas,implausible,detected,specific,multiple,0.019912092,0.03143494
+CASK,decline,concordant,plausible,detected,specific,Colon,0.019917554,0.018638542
+NBL1,caution,not_in_atlas,plausible,detected,specific,multiple,0.019963737,-0.05030215
+CLEC3B,decline,suppressed,plausible,discordant,specific,Testis,0.020212864,-0.053417801
+GPC6,caution,variable,plausible,detected,broad,multiple,0.020814081,-0.039621995
+NCKIPSD,decline,not_in_atlas,implausible,detected,specific,multiple,0.02082614,-0.032046745
+MFGE8,decline,variable,plausible,discordant,specific,Lung,0.020827926,0.115032976
+UBB,decline,concordant,implausible,detected,broad,Skin,0.020907269,0.093834673
+DDRGK1,caution,variable,plausible,detected,broad,multiple,0.020986782,0.026118542
+GDI2,decline,concordant,implausible,detected,specific,Testis,0.021229564,0.020245551
+LAMC3,decline,suppressed,plausible,discordant,specific,Lung,0.021551845,0.047687464
+IL18,decline,variable,plausible,detected,specific,Skin,0.021783095,0.071940042
+GCA,decline,suppressed,implausible,discordant,specific,Skin,0.021857481,-0.040272576
+PITPNA,decline,not_in_atlas,implausible,detected,specific,multiple,0.021893889,-0.020267443
+LIPA,decline,variable,no_data,detected,specific,Spleen,0.022081192,0.07629623
+HACL1,decline,variable,no_data,detected,specific,Testis,0.022281798,-0.046092839
+FAM3C,caution,variable,plausible,detected,broad,Skin,0.022433828,-0.027250087
+PSMD5,caution,not_in_atlas,no_data,detected,specific,multiple,0.022433828,0.025967139
+EPHB6,caution,not_in_atlas,no_data,detected,specific,multiple,0.022465614,-0.033641138
+NPLOC4,decline,concordant,implausible,detected,broad,Testis,0.022500185,0.011045676
+NPTX1,caution,variable,plausible,detected,specific,Cerebral cortex,0.0227743,0.055996926
+RGS10,decline,variable,implausible,detected,specific,Skin,0.022839848,-0.043550477
+OLFML1,caution,variable,plausible,detected,broad,multiple,0.022854746,0.173034861
+TNRC6B,decline,concordant,implausible,detected,broad,Skin,0.02288181,-0.027545662
+LYN,decline,variable,plausible,detected,specific,Spleen,0.022883049,0.042847331
+SV2B,caution,variable,plausible,detected,specific,Cerebral cortex,0.022883049,-0.064529366
+GMFG,caution,not_in_atlas,no_data,detected,specific,multiple,0.023072104,0.033715597
+UBE2Z,decline,concordant,implausible,detected,broad,Cerebral cortex,0.02322261,-0.012914462
+DCC,decline,suppressed,plausible,discordant,specific,Testis,0.023795898,-0.029228291
+PLOD1,decline,not_in_atlas,implausible,detected,specific,multiple,0.024099797,0.032651292
+EXTL2,caution,concordant,plausible,discordant,broad,Colon,0.024145653,-0.038006288
+IFIT2,decline,suppressed,implausible,discordant,specific,Kidney,0.024225938,0.056596674
+GAB1,caution,variable,no_data,detected,specific,multiple,0.024328484,0.059523241
+LSAMP,caution,not_in_atlas,plausible,detected,specific,multiple,0.02441326,0.028628483
+VSIG4,decline,suppressed,plausible,discordant,specific,Testis,0.024678157,0.099890208
+RGMA,caution,concordant,plausible,detected,broad,Colon,0.025104475,-0.03069239
+MCFD2,decline,variable,implausible,detected,specific,Skin,0.025441941,0.033535291
+TFRC,decline,variable,plausible,detected,specific,Lung,0.025609803,-0.039083066
+SSC5D,caution,concordant,plausible,detected,broad,Cerebral cortex,0.025691797,0.086687326
+MPP6,decline,not_in_atlas,no_data,not_in_panel,na,NA,0.025798106,0.0411225
+CFHR2,decline,suppressed,plausible,discordant,specific,multiple,0.026071031,0.093363032
+STXBP6,decline,variable,implausible,detected,specific,multiple,0.02660439,-0.036783941
+PLAT,decline,variable,plausible,detected,specific,Skin,0.026716443,-0.05803941
+SEMA6B,decline,variable,plausible,discordant,specific,Colon,0.026922657,-0.036327293
+USP14,caution,concordant,plausible,detected,specific,multiple,0.027226705,-0.01487245
+ADAM10,decline,variable,plausible,detected,specific,Skin,0.027356685,0.062332251
+UBL4A,decline,variable,implausible,detected,specific,multiple,0.027404395,-0.018519827
+IGFBP6,decline,variable,plausible,detected,specific,Lung,0.027923194,0.03622991
+DPP7,caution,variable,plausible,detected,broad,Skin,0.028533974,0.061660882
+IRF3,decline,concordant,implausible,detected,broad,Testis,0.028785899,0.034008974
+COL1A2,caution,concordant,plausible,detected,broad,Skin,0.028959308,0.255222039
+MTIF3,decline,concordant,implausible,detected,broad,Skin,0.028965136,0.038627442
+ENDOD1,caution,variable,plausible,detected,broad,Skin,0.028991731,0.042225359
+USP8,decline,variable,plausible,discordant,specific,Colon,0.028991731,0.013508479
+NUBP1,caution,variable,implausible,detected,broad,Skin,0.029048451,0.025916917
+GAA,caution,variable,no_data,discordant,specific,multiple,0.029315123,0.034160535
+ADH1B,decline,variable,implausible,discordant,specific,Liver,0.029568733,0.108713766
+EHBP1L1,caution,variable,no_data,detected,specific,multiple,0.029807022,0.049869401
+SNX5,caution,variable,plausible,detected,specific,multiple,0.029884172,0.014690182
+NRG3,caution,not_in_atlas,plausible,detected_1platform,specific,multiple,0.030280671,-0.032512416
+FSTL4,caution,not_in_atlas,plausible,detected_1platform,specific,multiple,0.030665222,-0.035861752
+TCEAL5,decline,suppressed,implausible,detected,specific,Testis,0.030983296,-0.039945767
+MAN1C1,caution,not_in_atlas,plausible,detected,specific,multiple,0.031038189,0.035185844
+VSTM2B,caution,not_in_atlas,plausible,detected_1platform,specific,multiple,0.031844019,-0.033572144
+ZNF483,decline,not_in_atlas,implausible,discordant,specific,multiple,0.032066812,-0.031319682
+SEMA4B,decline,variable,plausible,detected,specific,Stomach,0.032743043,0.035446823
+TAF10,decline,concordant,implausible,discordant,broad,multiple,0.032996359,-0.019789039
+SEZ6L2,caution,variable,plausible,detected,specific,Cerebral cortex,0.033096304,-0.031390115
+DDR2,caution,not_in_atlas,plausible,detected,specific,multiple,0.033178357,0.046405913
+CAMK2A,caution,variable,implausible,detected,specific,Cerebral cortex,0.033523403,-0.047700109
+UNC5A,caution,not_in_atlas,plausible,detected_1platform,specific,multiple,0.033726359,-0.030420323
+CASC4,decline,not_in_atlas,no_data,not_in_panel,na,NA,0.034383371,0.026830822
+MANF,caution,concordant,plausible,detected,specific,multiple,0.034483256,-0.026748804
+NSF,decline,concordant,implausible,detected,specific,Cerebral cortex,0.035422879,-0.029608694
+NISCH,decline,concordant,plausible,detected,specific,Skin,0.035445083,-0.016911303
+RBFOX1,decline,suppressed,implausible,discordant,specific,Stomach,0.035792656,-0.036523502
+HADHB,decline,variable,implausible,detected,broad,Skin,0.035921203,0.0262098
+CLIC4,decline,suppressed,plausible,detected,specific,Colon,0.036032931,0.075972559
+SUB1,decline,concordant,implausible,detected,broad,Skin,0.036492452,-0.029178242
+FGA,decline,suppressed,plausible,discordant,specific,multiple,0.03699473,0.138693606
+DDT,decline,variable,implausible,discordant,specific,Liver,0.037229102,0.038711068
+OSTF1,decline,concordant,implausible,detected,broad,Colon,0.037619031,0.020895238
+CDH5,decline,variable,plausible,detected,specific,Pancreas,0.037733182,-0.031463585
+PPIF,decline,not_in_atlas,implausible,detected,specific,multiple,0.037897118,-0.023573444
+APOH,decline,suppressed,plausible,discordant,specific,multiple,0.038680305,0.094098628
+NDRG1,caution,concordant,plausible,detected,broad,Skin,0.038981411,0.043769508
+ALCAM,decline,variable,plausible,detected,specific,Skin,0.039197144,0.030407295
+CHCHD7,decline,variable,implausible,discordant,specific,Stomach,0.03965156,-0.035804532
+NME1,caution,variable,plausible,detected,broad,Skin,0.04028699,-0.022792908
+TTR,caution,variable,plausible,discordant,specific,multiple,0.040367914,0.081189508
+CHI3L1,caution,not_in_atlas,plausible,detected,specific,multiple,0.04041025,0.082320712
+VAPA,caution,concordant,plausible,detected,broad,Skin,0.04041025,-0.013255709
+GM2A,decline,variable,no_data,detected,specific,Skin,0.040410556,0.067866004
+SCN3B,caution,not_in_atlas,plausible,detected,specific,multiple,0.040419659,-0.03779227
+COL1A1,caution,variable,plausible,detected,specific,multiple,0.040957001,0.262411931
+PTMA,decline,concordant,implausible,detected,broad,Cerebral cortex,0.040957001,0.055933794
+TLNRD1,caution,not_in_atlas,no_data,discordant,specific,multiple,0.041201785,-0.081117586
+NLGN2,decline,suppressed,plausible,detected,specific,Cerebral cortex,0.041407416,-0.035680284
+SCRG1,caution,concordant,plausible,detected,specific,multiple,0.041501468,-0.038415833
+DDB1,decline,concordant,implausible,detected,broad,Cerebral cortex,0.041607455,-0.011343699
+CHST1,caution,not_in_atlas,plausible,detected,specific,multiple,0.041693973,0.035262283
+SORT1,caution,variable,plausible,detected,specific,Cerebral cortex,0.04171938,0.026121498
+RAB2B,caution,not_in_atlas,plausible,detected,specific,multiple,0.041734321,0.020531707
+FH,decline,concordant,implausible,detected,broad,Testis,0.042820534,-0.030882123
+HRG,decline,suppressed,plausible,discordant,specific,Kidney,0.043471599,0.080623711
+SELENOW,decline,not_in_atlas,implausible,detected,specific,multiple,0.043668255,-0.025283096
+DTX3L,decline,not_in_atlas,implausible,detected,specific,multiple,0.044381585,0.052505481
+S1PR1,decline,concordant,plausible,discordant,specific,Colon,0.044381585,0.032830788
+NLGN1,caution,variable,plausible,discordant,specific,Cerebral cortex,0.044662822,-0.032553757
+TMED7,decline,concordant,plausible,discordant,specific,Colon,0.04468678,-0.017135107
+MFAP3L,decline,variable,plausible,detected,specific,Testis,0.045000696,-0.040832627
+MCAM,decline,variable,plausible,detected,specific,Skin,0.045002537,0.048256328
+BTN2A1,decline,variable,plausible,detected,specific,Skin,0.045218793,-0.037406381
+MGAT5,caution,concordant,plausible,detected,broad,Colon,0.045336464,0.040710474
+NOMO2,caution,concordant,plausible,detected,broad,Cerebral cortex,0.045602852,-0.017070764
+GSS,caution,variable,no_data,detected,specific,multiple,0.045708386,-0.02733508
+RFFL,caution,concordant,plausible,detected,broad,Colon,0.045794607,-0.033500839
+FBLN7,caution,not_in_atlas,plausible,detected,specific,multiple,0.045885037,-0.054306545
+C5,decline,suppressed,plausible,discordant,specific,multiple,0.04658298,0.054012176
+MPZL1,caution,concordant,plausible,detected,broad,Skin,0.047008545,0.02160883
+CNRIP1,caution,not_in_atlas,no_data,detected,specific,multiple,0.047600099,-0.027070108
+MYDGF,decline,variable,plausible,detected,specific,Skin,0.047600099,-0.019776068
+HADHA,decline,concordant,implausible,detected,broad,Colon,0.048119173,0.025820794
+TTC1,caution,variable,no_data,detected,broad,Skin,0.048476102,-0.017743107
+ADAM22,caution,not_in_atlas,plausible,detected,specific,multiple,0.048801049,-0.025323582
+MAPK11,decline,concordant,implausible,detected,broad,Cerebral cortex,0.048801049,-0.040920081
+LBP,decline,suppressed,plausible,discordant,specific,multiple,0.048819432,0.10574011
+CAND1,decline,variable,implausible,discordant,specific,multiple,0.049098419,0.017027689
+PLD3,accept,concordant,plausible,detected,specific,Cerebral cortex,0.049103356,0.034439449
+UROD,decline,not_in_atlas,implausible,detected,specific,multiple,0.049137638,0.017621138
+PDPK1,caution,concordant,plausible,detected,broad,Testis,0.04914104,0.018158205
+LRRTM1,caution,variable,plausible,discordant,specific,Cerebral cortex,0.049233126,-0.037982621
+DPP3,decline,variable,implausible,detected,specific,Skin,0.049358416,-0.023787008
+RABGAP1L,decline,not_in_atlas,implausible,detected,specific,multiple,0.835078303,-0.002226058
+NRXN1,caution,not_in_atlas,plausible,detected,specific,multiple,0.86599344,-0.004503904
