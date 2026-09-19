@@ -2,8 +2,11 @@
 
 import math
 import re
+from collections import Counter
+
 import pandas as pd
 
+# Kyte-Doolittle hydropathy (Kyte & Doolittle 1982)
 HYDRO_SCALE = {
     'A': 1.8, 'R': -4.5, 'N': -3.5, 'D': -3.5, 'C': 2.5,
     'Q': -3.5, 'E': -3.5, 'G': -0.4, 'H': -3.2, 'I': 4.5,
@@ -11,617 +14,257 @@ HYDRO_SCALE = {
     'S': -0.8, 'T': -0.7, 'W': -0.9, 'Y': -1.3, 'V': 4.2,
 }
 
+# Average residue masses and water, Expasy FindMod / Compute pI/Mw table (Gasteiger et al. 2005)
 AA_WEIGHTS = {
-    'A': 71.08, 'R': 156.18, 'N': 114.10, 'D': 115.09, 'C': 103.14,
-    'E': 129.12, 'Q': 128.13, 'G': 57.05, 'H': 137.14, 'I': 113.16,
-    'L': 113.16, 'K': 128.17, 'M': 131.19, 'F': 147.18, 'P': 97.12,
-    'S': 87.08, 'T': 101.11, 'W': 186.21, 'Y': 163.18, 'V': 99.13,
+    'A': 71.0788, 'R': 156.1875, 'N': 114.1038, 'D': 115.0886, 'C': 103.1388,
+    'E': 129.1155, 'Q': 128.1307, 'G': 57.0519, 'H': 137.1411, 'I': 113.1594,
+    'L': 113.1594, 'K': 128.1741, 'M': 131.1926, 'F': 147.1766, 'P': 97.1167,
+    'S': 87.0782, 'T': 101.1051, 'W': 186.2132, 'Y': 163.1760, 'V': 99.1326,
 }
+WATER_AVG = 18.01524
 
-
-# ---------------------------------------------------------------------------
-# Helpers
-# ---------------------------------------------------------------------------
-
-def _hydro_array(seq: str):
-    return [HYDRO_SCALE.get(aa, 0.0) for aa in seq]
-
-
-def _mean(xs):
-    return sum(xs) / max(len(xs), 1)
-
-
-def _fraction(seq: str, aa_set: set):
-    if not seq:
-        return 0.0
-    return sum(1 for aa in seq if aa in aa_set) / len(seq)
-
-
-def _count_n_glyco_motifs(seq: str):
-    """N-X-[S/T] where X != P."""
-    cnt = 0
-    for i in range(len(seq) - 2):
-        a, b, c = seq[i], seq[i + 1], seq[i + 2]
-        if a == "N" and b != "P" and c in ("S", "T"):
-            cnt += 1
-    return cnt
-
-
-def _max_hydrophobic_run(h, threshold=1.6, allow_gaps=0):
-    """Longest run where h[i] > threshold. Proxy for signal peptides / TM helices."""
-    best = 0
-    run = 0
-    gaps = 0
-    for x in h:
-        if x > threshold:
-            run += 1
-            gaps = 0
-        else:
-            if allow_gaps > 0 and run > 0 and gaps < allow_gaps:
-                gaps += 1
-                run += 1
-            else:
-                best = max(best, run)
-                run = 0
-                gaps = 0
-    best = max(best, run)
-    return best
-
-
-def _find_hydrophobic_segments(h, threshold=1.6, min_len=18, allow_gaps=1):
-    """Returns list of (start, end) segments qualifying as hydrophobic (TM-helix proxy)."""
-    segs = []
-    start = None
-    gaps = 0
-    for i, x in enumerate(h):
-        if x > threshold:
-            if start is None:
-                start = i
-            gaps = 0
-        else:
-            if start is not None and gaps < allow_gaps:
-                gaps += 1
-            else:
-                if start is not None:
-                    end = i
-                    if (end - start) >= min_len:
-                        segs.append((start, end))
-                start = None
-                gaps = 0
-    if start is not None:
-        end = len(h)
-        if (end - start) >= min_len:
-            segs.append((start, end))
-    return segs
-
-
-def _low_complexity_fraction(seq: str, win=20, entropy_thresh=2.2):
-    """Fraction of windows whose Shannon entropy is low (low complexity proxy)."""
-    if len(seq) < win:
-        return 0.0
-    n = 0
-    low = 0
-    for i in range(0, len(seq) - win + 1):
-        w = seq[i:i + win]
-        counts = {}
-        for aa in w:
-            counts[aa] = counts.get(aa, 0) + 1
-        ent = 0.0
-        for c in counts.values():
-            p = c / win
-            ent -= p * math.log(p + 1e-12, 2)
-        n += 1
-        if ent < entropy_thresh:
-            low += 1
-    return low / max(n, 1)
-
-
-def _uversky_disorder_fraction(seq: str, win=25):
-    """Crude disorder proxy inspired by Uversky heuristic."""
-    if len(seq) < win:
-        return 0.0
-    h = _hydro_array(seq)
-    charged = set("KRDE")
-    n = 0
-    dis = 0
-    for i in range(0, len(seq) - win + 1):
-        w = seq[i:i + win]
-        wh = h[i:i + win]
-        charge_frac = _fraction(w, charged)
-        hydro_mean = _mean(wh)
-        if (charge_frac >= 0.32) and (hydro_mean <= 0.2):
-            dis += 1
-        n += 1
-    return dis / max(n, 1)
-
-
-# ---------------------------------------------------------------------------
-# PEST motif scoring (protein degradation proxy)
-# ---------------------------------------------------------------------------
-_PEST_POSITIVE = set("RKH")
-_PEST_RESIDUES = set("PESTD")
-
-
-def _pest_score_region(region: str) -> float:
-    """Score a single inter-positive-charge region for PEST character.
-
-    The score is: 0.22 * (PEST fraction) - 0.005 * length.
-    Regions shorter than 12 residues are ignored (too short to be
-    recognised by the ubiquitin-proteasome system).
-    Returns a negative value for non-PEST regions, positive for PEST.
-    """
-    rlen = len(region)
-    if rlen < 12:
-        return -1.0
-
-    pest_count = sum(1 for aa in region if aa in _PEST_RESIDUES)
-    pest_frac = pest_count / rlen
-
-    # Weighted score following the ePESTfind approach
-    # Enrichment in PEST residues is rewarded; length is mildly penalised
-    score = 0.22 * pest_frac - 0.005 * rlen
-    return score
-
-
-def _find_pest_regions(seq: str, threshold: float = 0.0):
-    # Find positions of all positively charged residues
-    pos_positions = [-1]  # virtual boundary at start
-    for i, aa in enumerate(seq):
-        if aa in _PEST_POSITIVE:
-            pos_positions.append(i)
-    pos_positions.append(len(seq))  # virtual boundary at end
-
-    regions = []
-    for j in range(len(pos_positions) - 1):
-        start = pos_positions[j] + 1
-        end = pos_positions[j + 1]
-        if end - start < 12:
-            continue
-        region = seq[start:end]
-        score = _pest_score_region(region)
-        if score >= threshold:
-            regions.append({
-                "start": start,
-                "end": end,
-                "length": end - start,
-                "score": score,
-                "sequence": region,
-            })
-    return regions
-
-
-def _pest_features(seq: str):
-    regions = _find_pest_regions(seq, threshold=0.0)
-    if not regions:
-        return {
-            "pest_score_max": 0.0,
-            "pest_score_sum": 0.0,
-            "n_pest_regions": 0,
-            "pest_fraction": 0.0,
-        }
-    scores = [r["score"] for r in regions]
-    covered = sum(r["length"] for r in regions)
-    return {
-        "pest_score_max": max(scores),
-        "pest_score_sum": sum(scores),
-        "n_pest_regions": len(regions),
-        "pest_fraction": covered / len(seq) if len(seq) > 0 else 0.0,
-    }
-
-
-# ---------------------------------------------------------------------------
-# Codon Adaptation Index (CAI), translational efficiency proxy
-# ---------------------------------------------------------------------------
-_HUMAN_CODON_W = {
-    # Phe
-    'TTT': 0.452, 'TTC': 1.000,
-    # Leu
-    'TTA': 0.128, 'TTG': 0.206, 'CTT': 0.206, 'CTC': 0.317,
-    'CTA': 0.115, 'CTG': 1.000,
-    # Ile
-    'ATT': 0.490, 'ATC': 1.000, 'ATA': 0.243,
-    # Met (single codon)
-    'ATG': 1.000,
-    # Val
-    'GTT': 0.261, 'GTC': 0.419, 'GTA': 0.165, 'GTG': 1.000,
-    # Ser
-    'TCT': 0.621, 'TCC': 0.724, 'TCA': 0.483, 'TCG': 0.172,
-    'AGT': 0.483, 'AGC': 1.000,
-    # Pro
-    'CCT': 0.586, 'CCC': 1.000, 'CCA': 0.552, 'CCG': 0.207,
-    # Thr
-    'ACT': 0.480, 'ACC': 1.000, 'ACA': 0.560, 'ACG': 0.240,
-    # Ala
-    'GCT': 0.519, 'GCC': 1.000, 'GCA': 0.444, 'GCG': 0.185,
-    # Tyr
-    'TAT': 0.434, 'TAC': 1.000,
-    # Stop codons (excluded from CAI)
-    'TAA': 0.0, 'TAG': 0.0, 'TGA': 0.0,
-    # His
-    'CAT': 0.424, 'CAC': 1.000,
-    # Gln
-    'CAA': 0.346, 'CAG': 1.000,
-    # Asn
-    'AAT': 0.465, 'AAC': 1.000,
-    # Lys
-    'AAA': 0.432, 'AAG': 1.000,
-    # Asp
-    'GAT': 0.464, 'GAC': 1.000,
-    # Glu
-    'GAA': 0.427, 'GAG': 1.000,
-    # Cys
-    'TGT': 0.449, 'TGC': 1.000,
-    # Trp (single codon)
-    'TGG': 1.000,
-    # Arg
-    'CGT': 0.159, 'CGC': 0.376, 'CGA': 0.200, 'CGG': 0.376,
-    'AGA': 0.753, 'AGG': 1.000,
-    # Gly
-    'GGT': 0.282, 'GGC': 0.595, 'GGA': 0.416, 'GGG': 1.000,
+# epestfind hydropathy index: 10 * Kyte-Doolittle + 45 with the tyrosine correction (EMBOSS 6.6.0 epestfind manual)
+PEST_HI = {
+    'A': 63, 'C': 70, 'D': 10, 'E': 10, 'F': 72, 'G': 41, 'H': 13, 'I': 90, 'K': 6, 'L': 82,
+    'M': 64, 'N': 10, 'P': 29, 'Q': 10, 'R': 0, 'S': 36, 'T': 38, 'V': 87, 'W': 36, 'Y': 58,
 }
+PEST_WINDOW = 10        # epestfind default
+PEST_THRESHOLD = 5.0    # epestfind default
 
+FOLDINDEX_WINDOW = 51   # Prilusky et al. 2005
+
+# N-glycosylation sequon N-X-[S/T], X != P
+SEQUON = re.compile(r"N(?=[^P][ST])")
+
+_B = "TCAG"
+CODON_AA = dict(zip((a + b + c for a in _B for b in _B for c in _B),
+                    "FFLLSSSSYY**CC*WLLLLPPPPHHQQRRRRIIIMTTTTNNKKSSRRVVVVAAAADDEEGGGG"))
 _STOP_CODONS = {'TAA', 'TAG', 'TGA'}
 
 
-def _compute_cai(cds_seq: str) -> float:
-    log_sum = 0.0
-    n = 0
-    for i in range(0, len(cds_seq) - 2, 3):
-        codon = cds_seq[i:i + 3]
-        if len(codon) < 3:
-            break
-        if codon in _STOP_CODONS:
-            break
-        w = _HUMAN_CODON_W.get(codon)
-        if w is not None and w > 0:
-            log_sum += math.log(w)
-            n += 1
+def _fraction(seq, aa_set):
+    return sum(1 for aa in seq if aa in aa_set) / len(seq) if seq else 0.0
+
+
+def _low_complexity_fraction(seq, win=20, entropy_thresh=2.2):
+    # Custom rule, not SEG: fraction of 20-residue windows with Shannon entropy below 2.2 bits
+    if len(seq) < win:
+        return 0.0
+    n = low = 0
+    for i in range(len(seq) - win + 1):
+        counts = Counter(seq[i:i + win])
+        ent = -sum((c / win) * math.log(c / win, 2) for c in counts.values())
+        n += 1
+        low += ent < entropy_thresh
+    return low / n
+
+
+def _foldindex_disorder_fraction(seq, win=FOLDINDEX_WINDOW):
+    # FoldIndex (Prilusky et al. 2005): 2.785<H> - |<R>| - 1.151, the Uversky et al. 2000 boundary.
+    # <H> is Kyte-Doolittle rescaled to 0-1, <R> is (K + R - D - E) / n. Negative = predicted unfolded.
+    # Returns the fraction of windows with a negative index; a sequence shorter than the window is one window.
+    n = len(seq)
     if n == 0:
         return 0.0
-    return math.exp(log_sum / n)
+    win = min(win, n)
+    h = [0.0]
+    q = [0]
+    for aa in seq:
+        h.append(h[-1] + (HYDRO_SCALE[aa] + 4.5) / 9.0)
+        q.append(q[-1] + (aa in "KR") - (aa in "DE"))
+    unfolded = 0
+    for i in range(n - win + 1):
+        mean_h = (h[i + win] - h[i]) / win
+        mean_r = abs(q[i + win] - q[i]) / win
+        unfolded += (2.785 * mean_h - mean_r - 1.151) < 0
+    return unfolded / (n - win + 1)
 
 
-# ---------------------------------------------------------------------------
-# Kozak context scoring (translation initiation efficiency)
-# ---------------------------------------------------------------------------
-
-def _kozak_score(seq: str, atg_pos: int) -> float:
-
-    score = 0.0
-    total_weight = 0.0
-
-    # Position -3 (most important): A or G
-    pos = atg_pos - 3
-    weight = 3.0  # heavily weighted
-    total_weight += weight
-    if 0 <= pos < len(seq):
-        if seq[pos] in ('A', 'G'):
-            score += weight
-        # partial credit for pyrimidine
-    else:
-        pass  # can't score, leave at 0
-
-    # Position +4 (second most important): G
-    # +1 = A of ATG, so +4 = atg_pos + 3
-    pos = atg_pos + 3
-    weight = 2.0
-    total_weight += weight
-    if 0 <= pos < len(seq):
-        if seq[pos] == 'G':
-            score += weight
-
-    # Position -1: C (minor)
-    pos = atg_pos - 1
-    weight = 1.0
-    total_weight += weight
-    if 0 <= pos < len(seq):
-        if seq[pos] == 'C':
-            score += weight
-
-    # Position -2: C (minor)
-    pos = atg_pos - 2
-    weight = 1.0
-    total_weight += weight
-    if 0 <= pos < len(seq):
-        if seq[pos] == 'C':
-            score += weight
-
-    # Position -4: any purine is mildly favourable
-    pos = atg_pos - 4
-    weight = 0.5
-    total_weight += weight
-    if 0 <= pos < len(seq):
-        if seq[pos] in ('A', 'G'):
-            score += weight
-
-    # Position -5: any purine is mildly favourable
-    pos = atg_pos - 5
-    weight = 0.5
-    total_weight += weight
-    if 0 <= pos < len(seq):
-        if seq[pos] in ('A', 'G'):
-            score += weight
-
-    if total_weight == 0:
-        return 0.0
-    return score / total_weight
+def _pest_features(seq, win=PEST_WINDOW, threshold=PEST_THRESHOLD):
+    # PEST-FIND as in EMBOSS epestfind: regions between R/H/K (sequence ends count as flanks) of at least
+    # `win` residues with >=1 P, >=1 D/E and >=1 S/T; score = 0.55 * DEPST - 0.5 * hydrophobicity index.
+    # Reproduces the 14 motifs and scores of the manual's EXU2_DROPS example.
+    bounds = [-1] + [i for i, aa in enumerate(seq) if aa in "RHK"] + [len(seq)]
+    scores = []
+    covered = 0
+    for a, b in zip(bounds[:-1], bounds[1:]):
+        r = seq[a + 1:b]
+        if len(r) < win or "P" not in r or not set(r) & set("DE") or not set(r) & set("ST"):
+            continue
+        masses = [AA_WEIGHTS[aa] for aa in r]
+        total = sum(masses)
+        depst = 100 * (sum(m for aa, m in zip(r, masses) if aa in "DEPST")
+                       - AA_WEIGHTS['E'] - AA_WEIGHTS['P'] - AA_WEIGHTS['T']) / total
+        hydro = sum(m * PEST_HI[aa] for aa, m in zip(r, masses)) / total
+        score = 0.55 * depst - 0.5 * hydro
+        scores.append(score)
+        if score >= threshold:
+            covered += len(r)
+    potential = [s for s in scores if s >= threshold]
+    return {
+        "pest_score_max": max(scores) if scores else float("nan"),
+        "pest_score_sum": sum(potential),
+        "n_pest_regions": len(potential),
+        "pest_fraction": covered / len(seq) if seq else 0.0,
+    }
 
 
-def _kozak_category(score: float) -> str:
-    if score >= 0.75:
-        return "strong"
-    elif score >= 0.45:
-        return "moderate"
-    else:
-        return "weak"
+def codon_weights(cds_list):
+    # Sharp & Li 1987 relative adaptiveness: codon count / count of the most used synonymous codon.
+    # Met, Trp and stop codons excluded. Reference set = every CDS passed in.
+    n = Counter(c[i:i + 3] for c in cds_list for i in range(0, len(c) - 2, 3))
+    top = {}
+    for cod, aa in CODON_AA.items():
+        if aa not in "MW*":
+            top[aa] = max(top.get(aa, 0), n[cod])
+    return {cod: n[cod] / top[aa] for cod, aa in CODON_AA.items() if aa not in "MW*" and top[aa]}
 
 
-# ---------------------------------------------------------------------------
-# CDS / UTR extraction from full-length transcript
-# ---------------------------------------------------------------------------
+def _compute_cai(cds_seq, w):
+    logs = [math.log(w[cds_seq[i:i + 3]]) for i in range(0, len(cds_seq) - 2, 3)
+            if w.get(cds_seq[i:i + 3], 0) > 0]
+    return math.exp(sum(logs) / len(logs)) if logs else float("nan")
 
-def _find_cds(seq: str):
+
+def _kozak_score(seq, atg_pos):
+    # Number of the two key Kozak positions matched: purine at -3 and G at +4 (A of ATG = +1).
+    # 2 = strong, 1 = adequate, 0 = weak (Kozak 1986; Hernandez et al. 2019). NaN if -3 is not in the transcript.
+    if atg_pos < 3 or atg_pos + 3 >= len(seq):
+        return float("nan")
+    return int(seq[atg_pos - 3] in "AG") + int(seq[atg_pos + 3] == "G")
+
+
+def _kozak_category(score):
+    if score != score:
+        return None
+    return {2: "strong", 1: "adequate", 0: "weak"}[int(score)]
+
+
+def _find_cds(seq):
+    # Longest ATG-to-stop open reading frame of at least 30 nt; not the annotated CDS
     best = None
     for m in re.finditer('ATG', seq):
         start = m.start()
-        # scan in-frame for stop codon
         for j in range(start, len(seq) - 2, 3):
-            codon = seq[j:j + 3]
-            if codon in _STOP_CODONS:
-                orf_len = j - start
-                if orf_len >= 30:  # minimum ~10 amino acids
-                    if best is None or orf_len > (best[1] - best[0]):
-                        best = (start, j)
+            if seq[j:j + 3] in _STOP_CODONS:
+                if j - start >= 30 and (best is None or j - start > best[1] - best[0]):
+                    best = (start, j)
                 break
     return best
 
 
-def _seq_record(ensembl_id: str, seq: str):
+def _seq_record(ensembl_id, seq):
     plen = len(seq)
-    weight = sum(AA_WEIGHTS.get(aa, 0.0) for aa in seq) + 18.02
-    hydro_all = sum(HYDRO_SCALE.get(aa, 0.0) for aa in seq) / plen
-
-    h = _hydro_array(seq)
-
-    # N-terminus features (signal peptide proxy)
-    n = min(25, plen)
-    h_nterm = h[:n]
-    nterm_hydro_mean_1_25 = _mean(h_nterm)
-    nterm_max_hydrophobic_run_1_30 = _max_hydrophobic_run(
-        h[:min(30, plen)], threshold=1.6, allow_gaps=0
-    )
-
-    # Hydrophobic segments (TM proxy)
-    segs = _find_hydrophobic_segments(h, threshold=1.6, min_len=18, allow_gaps=1)
-    tm_helix_count_proxy = len(segs)
-    tm_helix_max_len = max((e - s) for s, e in segs) if segs else 0
-    tm_fraction = (sum((e - s) for s, e in segs) / plen) if segs else 0.0
-
-    # Composition / motifs
-    cysteine_fraction = _fraction(seq, set("C"))
-    charged_fraction = _fraction(seq, set("KRDE"))
-    proline_fraction = _fraction(seq, set("P"))
-    n_glyco_motif_count = _count_n_glyco_motifs(seq)
-
-    # Low complexity / disorder proxies
-    lc_fraction = _low_complexity_fraction(seq, win=20, entropy_thresh=2.2)
-    disorder_frac = _uversky_disorder_fraction(seq, win=25)
-
-    # PEST motifs (protein degradation / half-life proxy)
-    pest = _pest_features(seq)
-
-    return {
+    rec = {
         "ensembl_id": ensembl_id,
         "protein_length": plen,
-        "mol_weight_kDa": weight / 1000.0,
-        "hydrophobicity": hydro_all,
-        "nterm_hydro_mean_1_25": float(nterm_hydro_mean_1_25),
-        "nterm_max_hydrophobic_run_1_30": int(nterm_max_hydrophobic_run_1_30),
-        "tm_helix_count_proxy": int(tm_helix_count_proxy),
-        "tm_helix_max_len": int(tm_helix_max_len),
-        "tm_fraction": float(tm_fraction),
-        "cysteine_fraction": float(cysteine_fraction),
-        "charged_fraction": float(charged_fraction),
-        "proline_fraction": float(proline_fraction),
-        "n_glyco_motif_count": int(n_glyco_motif_count),
-        "low_complexity_fraction": float(lc_fraction),
-        "disorder_fraction_proxy": float(disorder_frac),
-        "pest_score_max": float(pest["pest_score_max"]),
-        "pest_score_sum": float(pest["pest_score_sum"]),
-        "n_pest_regions": int(pest["n_pest_regions"]),
-        "pest_fraction": float(pest["pest_fraction"]),
+        "mol_weight_kDa": (sum(AA_WEIGHTS[aa] for aa in seq) + WATER_AVG) / 1000.0,
+        "hydrophobicity": sum(HYDRO_SCALE[aa] for aa in seq) / plen,
+        "cysteine_fraction": _fraction(seq, set("C")),
+        "charged_fraction": _fraction(seq, set("KRDE")),
+        "proline_fraction": _fraction(seq, set("P")),
+        "n_glyco_motif_count": len(SEQUON.findall(seq)),
+        "low_complexity_fraction": _low_complexity_fraction(seq),
+        "disorder_fraction_foldindex": _foldindex_disorder_fraction(seq),
     }
+    rec.update(_pest_features(seq))
+    return rec
 
 
-# ---------------------------------------------------------------------------
-# Public API
-# ---------------------------------------------------------------------------
+def _gc(seq):
+    return (seq.count('G') + seq.count('C')) / len(seq) * 100 if seq else None
 
-def _cdna_record(ensembl_id: str, seq_str: str):
+
+def _cdna_record(ensembl_id, seq_str):
     slen = len(seq_str)
     if slen == 0:
         return None
-
-    gc = (seq_str.count('G') + seq_str.count('C')) / slen * 100
-    codons = [seq_str[i:i + 3] for i in range(0, slen - 2, 3)]
-    complexity = len(set(codons)) / 64 if codons else 0
-
     record = {
         'Gene stable ID': ensembl_id,
-        'manual_gc_content': gc,
+        'manual_gc_content': _gc(seq_str),
         'manual_cdna_length': slen,
-        'sequence_complexity': complexity,
-        'cai': None,
-        'kozak_score': None,
-        'kozak_category': None,
-        'utr5_length': None,
-        'utr3_length': None,
-        'cds_length': None,
-        'utr5_gc': None,
-        'utr3_gc': None,
-        'utr3_to_cds_ratio': None,
+        'cai': None, 'kozak_score': None, 'kozak_category': None,
+        'utr5_length': None, 'utr3_length': None, 'cds_length': None,
+        'utr5_gc': None, 'utr3_gc': None, 'utr3_to_cds_ratio': None,
     }
-
-    # Try to find the longest ORF
     cds = _find_cds(seq_str)
-    if cds is not None:
-        atg_pos, stop_pos = cds
-        cds_seq = seq_str[atg_pos:stop_pos]
-        cds_len = stop_pos - atg_pos
-
-        # CAI
-        record['cai'] = _compute_cai(cds_seq)
-
-        # Kozak context
-        kscore = _kozak_score(seq_str, atg_pos)
-        record['kozak_score'] = kscore
-        record['kozak_category'] = _kozak_category(kscore)
-
-        # UTR lengths
-        utr5_len = atg_pos  # bases before ATG
-        # 3'UTR starts after stop codon (stop codon is 3 bases)
-        utr3_start = stop_pos + 3
-        utr3_len = max(0, slen - utr3_start)
-
-        record['utr5_length'] = utr5_len
-        record['utr3_length'] = utr3_len
-        record['cds_length'] = cds_len
-
-        # UTR GC content (can differ from overall GC and affects stability)
-        if utr5_len > 0:
-            utr5_seq = seq_str[:atg_pos]
-            record['utr5_gc'] = (
-                (utr5_seq.count('G') + utr5_seq.count('C')) / utr5_len * 100
-            )
-        if utr3_len > 0:
-            utr3_seq = seq_str[utr3_start:]
-            record['utr3_gc'] = (
-                (utr3_seq.count('G') + utr3_seq.count('C')) / utr3_len * 100
-            )
-
-        # 3'UTR-to-CDS ratio (long 3'UTRs harbour more regulatory elements)
-        if cds_len > 0:
-            record['utr3_to_cds_ratio'] = utr3_len / cds_len
-
+    if cds is None:
+        return record
+    atg_pos, stop_pos = cds
+    utr3_start = stop_pos + 3
+    cds_len = stop_pos - atg_pos
+    utr3_len = max(0, slen - utr3_start)
+    kscore = _kozak_score(seq_str, atg_pos)
+    record.update({
+        '_cds': seq_str[atg_pos:stop_pos],
+        'kozak_score': kscore,
+        'kozak_category': _kozak_category(kscore),
+        'utr5_length': atg_pos,
+        'utr3_length': utr3_len,
+        'cds_length': cds_len,
+        'utr5_gc': _gc(seq_str[:atg_pos]),
+        'utr3_gc': _gc(seq_str[utr3_start:]),
+        'utr3_to_cds_ratio': utr3_len / cds_len,
+    })
     return record
 
 
-def parse_cdna_fasta(file_path):
-    results = []
+def _read_fasta(file_path):
+    current_id, current_seq = None, []
     with open(file_path, 'r') as f:
-        current_id = None
-        current_seq = []
-
         for line in f:
             line = line.strip()
             if not line:
                 continue
             if line.startswith(">"):
                 if current_id:
-                    seq_str = "".join(current_seq).upper()
-                    rec = _cdna_record(current_id, seq_str)
-                    if rec is not None:
-                        results.append(rec)
-
+                    yield current_id, "".join(current_seq).upper()
                 current_id = line[1:].split('|')[0].split('.')[0].strip()
                 current_seq = []
             else:
                 current_seq.append(line)
+    if current_id:
+        yield current_id, "".join(current_seq).upper()
 
-        # Process the very last entry
-        if current_id:
-            seq_str = "".join(current_seq).upper()
-            rec = _cdna_record(current_id, seq_str)
-            if rec is not None:
-                results.append(rec)
 
+def parse_cdna_fasta(file_path):
+    results = [r for r in (_cdna_record(i, s) for i, s in _read_fasta(file_path)) if r is not None]
+    cds_list = [r['_cds'] for r in results if '_cds' in r]
+    w = codon_weights(cds_list)
+    print(f"  codon weights counted from {len(cds_list):,} open reading frames")
+    for r in results:
+        if '_cds' in r:
+            r['cai'] = _compute_cai(r.pop('_cds'), w)
     return pd.DataFrame(results)
 
 
+def _one_per_gene(df):
+    n_dup = int(df["ensembl_id"].duplicated().sum())
+    print(f"  {len(df):,} protein records, {n_dup:,} extra records for a gene already seen (longest kept)")
+    return (df.sort_values(["ensembl_id", "protein_length"], ascending=[True, False])
+              .drop_duplicates("ensembl_id", keep="first")
+              .reset_index(drop=True))
+
+
 def parse_protein_fasta(file_path):
-    """Parse protein FASTA file and return DataFrame with basic protein features."""
-    results = []
-    with open(file_path, 'r') as f:
-        current_id, current_seq = None, []
-        for line in f:
-            line = line.strip()
-            if not line:
-                continue
-            if line.startswith(">"):
-                if current_id:
-                    seq = "".join(current_seq).upper().replace('*', '')
-                    if len(seq) > 0:
-                        plen = len(seq)
-                        weight = sum(AA_WEIGHTS.get(aa, 0) for aa in seq) + 18.02
-                        hydro = sum(HYDRO_SCALE.get(aa, 0) for aa in seq) / plen
-                        results.append({
-                            "ensembl_id": current_id,
-                            "protein_length": plen,
-                            "mol_weight_kDa": weight / 1000,
-                            "hydrophobicity": hydro,
-                        })
-                current_id = line[1:].split('|')[0].split('.')[0].strip()
-                current_seq = []
-            else:
-                current_seq.append(line)
-
-        # flush last record
-        if current_id:
-            seq = "".join(current_seq).upper().replace('*', '')
-            if len(seq) > 0:
-                plen = len(seq)
-                weight = sum(AA_WEIGHTS.get(aa, 0) for aa in seq) + 18.02
-                hydro = sum(HYDRO_SCALE.get(aa, 0) for aa in seq) / plen
-                results.append({
-                    "ensembl_id": current_id,
-                    "protein_length": plen,
-                    "mol_weight_kDa": weight / 1000,
-                    "hydrophobicity": hydro,
-                })
-
-    df = pd.DataFrame(results)
-
-    # keep the longest protein if duplicates exist
-    df = (df.sort_values(["ensembl_id", "protein_length"], ascending=[True, False])
-            .drop_duplicates("ensembl_id", keep="first")
-            .reset_index(drop=True))
-
-    df["isoform_rule"] = "MANE_Select"
-    return df
+    """Length, mass and mean hydropathy only."""
+    rows = []
+    for ensembl_id, seq in _read_fasta(file_path):
+        seq = "".join(aa for aa in seq if aa in HYDRO_SCALE)
+        if seq:
+            rows.append({
+                "ensembl_id": ensembl_id,
+                "protein_length": len(seq),
+                "mol_weight_kDa": (sum(AA_WEIGHTS[aa] for aa in seq) + WATER_AVG) / 1000,
+                "hydrophobicity": sum(HYDRO_SCALE[aa] for aa in seq) / len(seq),
+            })
+    return _one_per_gene(pd.DataFrame(rows))
 
 
 def parse_protein_fasta_with_features(file_path):
-    results = []
-    with open(file_path, 'r') as f:
-        current_id, current_seq = None, []
-        for line in f:
-            line = line.strip()
-            if not line:
-                continue
-            if line.startswith(">"):
-                if current_id:
-                    seq = "".join(current_seq).upper().replace('*', '')
-                    seq = "".join([aa for aa in seq if aa in HYDRO_SCALE])
-                    if len(seq) > 0:
-                        results.append(_seq_record(current_id, seq))
-                current_id = line[1:].split('|')[0].split('.')[0].strip()
-                current_seq = []
-            else:
-                current_seq.append(line)
-
-        # flush last
-        if current_id:
-            seq = "".join(current_seq).upper().replace('*', '')
-            seq = "".join([aa for aa in seq if aa in HYDRO_SCALE])
-            if len(seq) > 0:
-                results.append(_seq_record(current_id, seq))
-
-    df = pd.DataFrame(results)
-
-    # keep longest isoform if duplicates exist
-    df = (df.sort_values(["ensembl_id", "protein_length"], ascending=[True, False])
-            .drop_duplicates("ensembl_id", keep="first")
-            .reset_index(drop=True))
-
-    df["isoform_rule"] = "MANE_Select"
-    return df
+    rows = []
+    for ensembl_id, seq in _read_fasta(file_path):
+        seq = "".join(aa for aa in seq if aa in HYDRO_SCALE)
+        if seq:
+            rows.append(_seq_record(ensembl_id, seq))
+    return _one_per_gene(pd.DataFrame(rows))

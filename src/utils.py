@@ -1,4 +1,5 @@
 import numpy as np
+import pandas as pd
 import math
 import collections
 
@@ -11,8 +12,16 @@ from sklearn.metrics import (
     balanced_accuracy_score,
     f1_score
 )
-from scipy.stats import spearmanr, fisher_exact
+from scipy.stats import spearmanr, fisher_exact, pearsonr
 from scipy.special import betaln
+from sklearn.ensemble import HistGradientBoostingClassifier
+
+N_TOP_FEATURES = 15
+N_FOLDS = 5
+MIN_DETECTED = 3      # at least this many tissues for a stable median
+N_BOOTSTRAP = 1000
+N_PERMUTATIONS = 1000
+SEED = 42
 
 def section(title):
     print(f"\n{'=' * 60}")
@@ -117,7 +126,6 @@ def compute_ordinal_metrics(y_true, y_pred_continuous):
 
 
 def effect_size_r(u_stat, n1, n2):
-    """Rank-biserial correlation as effect size for Mann-Whitney U."""
     return 1 - (2 * u_stat) / (n1 * n2)
 
 
@@ -256,6 +264,7 @@ def make_tissue_pivot(imp_df, n_top_feats=N_TOP_FEATURES, exclude_rna=False):
     top_feats = pivot.mean().nlargest(n_top_feats).index
     return pivot[top_feats]
 
+
 def fit_predict(X_tr, y_tr, X_te, params, cat_features=None, interaction_cst=None):
     """Fit one HistGradientBoostingClassifier and return P(y=1) on X_te."""
     clf = HistGradientBoostingClassifier(
@@ -296,8 +305,8 @@ def within_group_auc(y, p, groups):
     }
 
 
-def paired_cluster_bootstrap_delta(y, p_a, p_b, groups, n_boot=N_BOOT,
-                                   metric_fn=roc_auc_score, seed=SEED):
+def paired_cluster_bootstrap_delta(y, p_a, p_b, groups, n_boot=1000,
+                                   metric_fn=roc_auc_score, seed=42):
 
     rng = np.random.default_rng(seed)
     y = np.asarray(y); p_a = np.asarray(p_a); p_b = np.asarray(p_b)
@@ -466,7 +475,7 @@ def interaction_effects(long, value_col, gene_col="ensembl_id",
     return d
 
 
-def balance_grid(frames, min_tissues=MIN_TISSUES):
+def balance_grid(frames, min_tissues=6):
     """
     Reduce a set of {name: long_df} to one shared, near-balanced gene x tissue
     grid. Every platform must be decomposed on the same grid or the interaction
@@ -498,7 +507,7 @@ def balance_grid(frames, min_tissues=MIN_TISSUES):
     return out, sorted(genes), tissues
 
 
-def cross_platform_rho(a, b, name_a, name_b, n_perm=N_PERM, seed=SEED):
+def cross_platform_rho(a, b, name_a, name_b, n_perm=200, seed=42):
     """
     Spearman correlation of interaction effects on shared cells, with a
     within-gene tissue-label permutation null.
@@ -529,7 +538,7 @@ def cross_platform_rho(a, b, name_a, name_b, n_perm=N_PERM, seed=SEED):
     }
 
 
-def split_half_interaction(obs, value_col, n_rep=N_SPLITHALF, seed=SEED,
+def split_half_interaction(obs, value_col, n_rep=50, seed=42,
                            subset_genes=None):
     """
     Reliability of the interaction effect, using cell types within a (gene,
@@ -687,7 +696,7 @@ def cell_matrix(obs, value_col, min_coverage=0.8):
     return cell[cell["ensembl_id"].isin(keep)].copy()
 
 
-def partition_null(cell, value_col, n_perm=N_PERM_VARIANCE, seed=SEED):
+def partition_null(cell, value_col, n_perm=200, seed=42):
     rng = np.random.default_rng(seed)
     tmp = cell.copy()
     rows = []
@@ -699,7 +708,7 @@ def partition_null(cell, value_col, n_perm=N_PERM_VARIANCE, seed=SEED):
     return pd.DataFrame(rows)
 
 
-def split_half_reliability(obs, value_col, n_rep=N_SPLITHALF, seed=SEED,
+def split_half_reliability(obs, value_col, n_rep=50, seed=42,
                            subset_genes=None):
     rng = np.random.default_rng(seed)
     obs = obs[["ensembl_id", "ts_tissue", "ts_cell_type", value_col]].dropna().copy()
